@@ -11,14 +11,13 @@ concurrency:
   cancel-in-progress: false
 
 jobs:
-  publish:
+  build:
     runs-on: ubuntu-latest
     permissions:
-      contents: write
-      pages: write
-      id-token: write
-      actions: write
-    environment: github-pages
+      contents: read
+    outputs:
+      release_id: ${{ steps.render.outputs.release_id }}
+      published: ${{ steps.render.outputs.published }}
     env:
       GH_TOKEN: ${{ github.token }}
       GH_REPO: ${{ github.repository }}
@@ -28,9 +27,12 @@ jobs:
           ref: main
           persist-credentials: false
       - name: Verify the latest EXE and render the page
+        id: render
         run: |
           set -euo pipefail
           gh api "repos/$GH_REPO/releases/latest" > release.json
+          echo "release_id=$(jq -er '.id' release.json)" >> "$GITHUB_OUTPUT"
+          echo "published=$(jq -er '.published_at' release.json)" >> "$GITHUB_OUTPUT"
           tag=$(jq -er '.tag_name' release.json)
           [[ "$tag" =~ ^v[0-9]+\.[0-9]+\.[0-9]+$ ]]
           asset=$(jq -ec '.assets[] | select(.state=="uploaded" and .name=="PoEhavshiy.exe")' release.json)
@@ -50,12 +52,25 @@ jobs:
         with:
           path: site
           retention-days: 1
-      - uses: actions/deploy-pages@v4
+  publish:
+    needs: build
+    runs-on: ubuntu-latest
+    environment: github-pages
+    permissions:
+      contents: write
+      pages: write
+      id-token: write
+      actions: write
+    steps:
+      - uses: actions/deploy-pages@v5
       - name: Remove superseded downloads and page archives
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GH_REPO: ${{ github.repository }}
+          current: ${{ needs.build.outputs.release_id }}
+          published: ${{ needs.build.outputs.published }}
         run: |
           set -euo pipefail
-          current=$(jq -r '.id' release.json)
-          published=$(jq -r '.published_at' release.json)
           gh api --paginate "repos/$GH_REPO/releases?per_page=100" |
             jq -r --arg cutoff "$published" '.[] | select(.draft == false and .published_at < $cutoff) | .tag_name' |
             while read -r old; do
