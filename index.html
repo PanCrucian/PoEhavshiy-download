@@ -11,14 +11,19 @@ main{width:min(100%,590px);padding:40px 24px;text-align:center}
 h1{font:normal clamp(40px,10vw,72px)/1.1 Georgia,serif;margin:16px 0}
 p{color:#d1c8bd;margin:0 auto 32px;max-width:415px}
 small{color:#c0afa1;font-size:14px}
-a{display:block;width:fit-content;margin:0 auto 12px;padding:15px 28px;border-radius:9px;background:#f1c68b;color:#291b0d;font-weight:650;text-decoration:none}
-a:hover{background:#ffdaaa}a:focus-visible{outline:3px solid white;outline-offset:4px}
+a{color:#f1c68b;text-underline-offset:4px}
+a:hover{color:#ffdaaa}a:focus-visible{outline:3px solid white;outline-offset:4px}
+.download{display:block;width:fit-content;margin:18px auto 10px;padding:15px 28px;border-radius:9px;background:#f1c68b;color:#291b0d;font-weight:650;text-decoration:none}
+.download:hover{background:#ffdaaa;color:#291b0d}
+footer{margin-top:36px;font-size:15px}
 </style>
 <main>
 <small>PATH OF EXILE 2</small>
 <h1>PoEhavshiy</h1>
 <p>Автоматическое использование фласок, метки на карте и цены предметов в игре.</p>
-<a href="https://github.com/PanCrucian/PoEhavshiy-download/releases/latest/download/PoEhavshiy.exe">Скачать PoEhavshiy.exe ↓</a>
+<div>Версия {{version}} · Сборка от <time datetime="{{date}}">{{date_ru}}</time></div>
+<a class="download" href="https://github.com/PanCrucian/PoEhavshiy-download/releases/latest/download/PoEhavshiy.exe">Скачать PoEhavshiy.exe ↓</a>
 <small>Windows x64 · Без установки</small>
+<footer><a href="https://docs.google.com/spreadsheets/d/1IPBVF8Qj69og7ALs3V2QbhYcRwdOfOgHSmFqltawN6c/edit?gid=0#gid=0" target="_blank" rel="noopener noreferrer">Оставить пожелание в Google Таблицах ↗</a></footer>
 </main>
 </html>
