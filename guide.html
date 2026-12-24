@@ -6,11 +6,11 @@
 <link rel="icon" href="./logo.png?v=2" type="image/png">
 <title>Как настроить PoEhavshiy для Path of Exile 2</title>
 <link rel="canonical" href="https://pancrucian.github.io/PoEhavshiy-download/guide.html">
-<meta name="description" content="Как настроить PoEhavshiy для PoE 2. Маршруты к цитаделям и Corrupted Nexus, цены наград, фласки по точному запасу HP, подбор и опознание вещей, оценка экипировки и DPS.">
+<meta name="description" content="Как настроить PoEhavshiy в PoE 2, назначить кнопки мыши, найти The Ezomyte Megaliths, опознать добычу и прочитать ценники trade2.">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://pancrucian.github.io/PoEhavshiy-download/guide.html">
 <meta property="og:title" content="Как настроить PoEhavshiy для Path of Exile 2">
-<meta property="og:description" content="Как настроить PoEhavshiy для PoE 2. Маршруты к цитаделям и Corrupted Nexus, цены наград, фласки по точному запасу HP, подбор и опознание вещей, оценка экипировки и DPS.">
+<meta property="og:description" content="Как настроить PoEhavshiy в PoE 2, назначить кнопки мыши, найти The Ezomyte Megaliths, опознать добычу и прочитать ценники trade2.">
 <meta property="og:image" content="https://pancrucian.github.io/PoEhavshiy-download/logo.png">
 <meta name="twitter:card" content="summary">
 <script type="application/ld+json">
@@ -20,7 +20,7 @@
   "@type": "TechArticle",
   "version": "{{version}}",
   "dateModified": "{{date}}",
-  "about": ["Atlas Navigator", "Опознание при подборе", "Оценка экипировки на trade2"],
+  "about": ["Atlas Navigator", "Опознание при подборе", "Оценка экипировки на trade2", "The Ezomyte Megaliths", "Кнопки мыши"],
   "headline": "Как настроить PoEhavshiy для Path of Exile 2",
   "inLanguage": [
     "ru",
@@ -75,6 +75,7 @@ details,div[id],h2{scroll-margin-top:20px} details:target>summary{color:#ffdeaa}
 <p><b>All targets</b> shows the routes together without moving the map. The eye hides the route and keeps the selected destination. Disable <b>Pan Atlas with mouse</b> to move the map yourself. Mouse input or Esc interrupts an automatic pan.</p></details>
 <details><summary>Choose a destination</summary>
 <p><b>Citadels</b> tracks the bosses. <b>Citadel cities</b> tracks maps in Vaal, Ezomyte and Faridun city biomes. <b>Corrupted Nexus</b> leads to the source of corruption. Check the Waystone requirements in the game.</p>
+<p>Choose <b>The Ezomyte Megaliths</b> for runes or <b>The Silent Cave</b> for Greater Essences. Both need a Tier 11 or higher Waystone. Vaults of Kamasa has chests and gold. Moment of Zen offers a choice of unique items. The four rune prices on the Megaliths tooltip are individual prices for possible drops.</p>
 <p><b>Burning battles</b> marks Conqueror missions. Check the treasury for Beckon the Warlord after a win. Select <b>Conqueror castles</b> for the castles themselves. Pick Untainted Paradise for XP, Castaway for gold or Azmerian Ranges to craft The Taming.</p></details>
 <details><summary>Inspect rewards and refresh prices</summary>
 <p>Hover over a gold ring and hold <b>Alt</b> to reveal the controls. Click the circular arrows to update the listed rewards. The pin keeps the tooltip open so you can drag it by the title. Hold Alt again to close it. Change the key in <b>Map &amp; Atlas → Hold tooltip</b>.</p>
@@ -88,8 +89,10 @@ details,div[id],h2{scroll-margin-top:20px} details:target>summary{color:#ffdeaa}
 <details><summary>Limit Ritual searches</summary>
 <p>In <b>Ritual</b>, enable trade2. Choose <b>None</b>, then select the groups you want, for example Omens and Sacred Bloom. Other sections keep their own settings. The site sets request limits. Wait for the countdown before refreshing.</p></details>
 <details><summary>What does a price mean?</summary>
-<p>Magic gear matches the base and each explicit modifier at the same tier or better where ranges are known. With one modifier on uncorrupted magic gear, the search also requires the same open prefix or suffix. Rare gear uses combined stats such as life and resistances. Waystones also use their positive map properties. Tablets match the base type and explicit modifiers. Unique tablets also match their name.</p>
-<p>Unidentified magic and rare items skip automatic searches. For identified magic and rare gear, PoEhavshiy compares the two lowest instant buyout prices from different sellers among the first five eligible groups. Listings older than 48 hours are excluded. The lower price appears on the tag. A <b>~</b> means the second price is over 10% higher. With fewer than two sellers, the tag reads <b>NO PRICE</b>.</p>
+<p>Magic gear matches the base and explicit modifiers. A single affix on uncorrupted gear also requires the same free prefix or suffix. For normal and magic gear above 20% quality, the search uses that quality as a minimum.</p>
+<p>Rare gear uses totals such as life and resistances. The search also checks base modifiers on rings, amulets, belts and bows. Where supported, elemental bows use DPS, attacks per second and critical chance. Otherwise the search uses the individual modifiers. Waystones use map properties. Tablets use the base and explicit modifiers, plus the name for unique tablets.</p>
+<p>Trade2 searches cover the last 7 days. For magic and rare gear, the tag shows the lower of two instant buyout prices from different sellers. <b>~</b> means the second price is over 10% higher. <b>*</b> marks a single seller. Hover for the listing age. This price is excluded from inventory, stash and loot totals.</p>
+<p><b>ID?</b> means the item needs identification. <b>M?</b> means the app could not match a modifier. Both skip automatic searches. A dash means no price is available.</p>
 <p>Other items generally use the median of up to five offers. Currency exchange rates are calculated separately.</p></details>
 <details><summary>Update and clear the price cache</summary>
 <p>Open <b>Settings → Prices → Price cache</b>. Check the league, refresh poe.ninja or clear trade2 prices. Stash refresh keeps older values until new ones arrive. Clearing all leagues preserves Ange exchange rates, stash tab contents and request limits.</p>
@@ -105,10 +108,11 @@ details,div[id],h2{scroll-margin-top:20px} details:target>summary{color:#ffdeaa}
 <li>Run the installer, approve the Windows prompt and follow the setup wizard. Restart Windows if prompted.</li>
 <li>Open PoEhavshiy, enable <b>Gamepad</b> under <b>Healing</b> and match the flask and skill buttons to your in-game bindings.</li></ol>
 <p>If the game ignores the second controller, disconnect your physical gamepad, enable the virtual controller first, then reconnect your gamepad.</p></div></details>
+<details id="mouse-en"><summary>Bind a mouse button</summary><p>Click the current binding, then press the left, right, middle or side button (M4 or M5) in the app. Esc cancels. Match the game bindings for flasks, skills and inventory.</p></details>
 <details id="loot-en"><summary>Loot and item pickup</summary>
 <p>In <b>Loot → Item pickup</b>, start with <b>Hold key</b> and hold F near a visible label. <b>Automatic</b> moves the cursor and clicks for you. Each mode has a separate radius. Chests and searchable bodies have separate switches. Use mouse and keyboard mode. Choose <b>Off</b> to stop.</p>
 <p>In <b>Loot → Identify on pickup</b>, select magic items, rare items or both. Put Scrolls of Wisdom in your inventory and match the inventory key to the game (default <b>I</b>).</p>
-<p>On a map, release the pickup key and stop moving your character and mouse for 0.3 seconds. The app opens the inventory, spends one scroll per eligible new item and closes it. It skips uniques and items you already had. Opening the inventory yourself or changing areas clears the queue.</p></details>
+<p>On a map, release the pickup key and stop moving your character and mouse for 0.3 seconds. The app opens the inventory once for the queue and uses one scroll per eligible item. Player input can interrupt the queue. It skips uniques and items you already had. Opening the inventory yourself or changing areas clears the queue.</p></details>
 <details id="dps-en"><summary>Map, experience and DPS</summary>
 <p>Choose marker groups in <b>Map &amp; Atlas</b>. Drag the experience, loot and DPS cards with the key set in Settings. <b>DPS meter</b> estimates enemy life and shield lost, including allied damage and excluding overkill. The gold line shows the selected skill with current buffs.</p></details>
 <details><summary>Inventory and stash</summary>
@@ -135,6 +139,7 @@ details,div[id],h2{scroll-margin-top:20px} details:target>summary{color:#ffdeaa}
 <p>Режим <b>Все цели</b> показывает маршруты вместе и оставляет камеру на месте. Глаз скрывает маршрут и сохраняет выбор. Для ручного перемещения отключите <b>Сдвиг атласа мышью</b>. Движение мыши или Esc прерывает автоматический переход.</p></details>
 <details><summary>Выбрать цель</summary>
 <p><b>Цитадели</b> ведут к боссам, а <b>Города цитаделей</b> показывают карты в регионах Vaal, Ezomyte и Faridun. <b>Corrupted Nexus</b> отмечает источник осквернения. Требования к путевому камню смотрите в игре.</p>
+<p>В <b>The Ezomyte Megaliths</b> можно получить руны, а в <b>The Silent Cave</b> высшие эссенции. Для обеих карт нужен путевой камень от T11. В Vaults of Kamasa вас ждут сундуки и золото, в Moment of Zen можно выбрать уникальный предмет. В подсказке мегалитов указаны цены четырёх возможных рун по отдельности.</p>
 <p><b>Битвы с огоньком</b> отмечают миссии завоевателей. После победы проверьте, есть ли в сокровищнице Beckon the Warlord. Для пути к замкам выберите <b>Замки завоевателей</b>. За опытом идите в Untainted Paradise, за золотом в Castaway, а для крафта The Taming выберите Azmerian Ranges.</p></details>
 <details><summary>Узнать цену награды и закрепить подсказку</summary>
 <p>Наведите курсор на золотое кольцо и удерживайте <b>Alt</b>. Нажмите круговые стрелки, чтобы обновить цены наград. Булавка закрепляет подсказку. Перетащите её за заголовок. Чтобы закрыть, снова зажмите Alt и нажмите крестик. Клавиша меняется в <b>Map &amp; Atlas → Удерживать подсказку</b>.</p>
@@ -148,9 +153,10 @@ details,div[id],h2{scroll-margin-top:20px} details:target>summary{color:#ffdeaa}
 <details><summary>Ограничить запросы в ритуале</summary>
 <p>В разделе <b>Ритуал</b> включите trade2. Нажмите <b>Снять все</b> и отметьте нужные группы, например Знамения и Sacred Bloom. В остальных разделах действуют свои настройки. Если сайт временно ограничил запросы, дождитесь окончания отсчёта.</p></details>
 <details><summary>Как читать цены</summary>
-<p>Для синей экипировки поиск учитывает базу и все явные моды. Если известен диапазон значений, подойдут моды того же тира или лучше. У неосквернённой вещи с одним модом также учитывается свободный префикс или суффикс. Для редких вещей сравниваются и суммарные характеристики, например здоровье и сопротивления. Для путевых камней важны положительные параметры карты. У скрижалей учитываются тип и явные моды, у уникальных скрижалей также название.</p>
-<p>Программа пропускает неопознанные синие и жёлтые вещи. Для опознанной экипировки этих редкостей она сравнивает две самые низкие цены мгновенного выкупа у разных продавцов среди первых пяти подходящих групп предложений. Объявления старше 48 часов исключаются.</p>
-<p>На ценнике видна меньшая цена. Знак <b>~</b> означает, что вторая выше более чем на 10%. Если продавцов меньше двух, появится <b>NO PRICE</b>. Для других предметов обычно берётся медиана до пяти предложений. Курсы валютной биржи рассчитываются отдельно.</p>
+<p>Для синей экипировки поиск учитывает базу и явные моды. У неосквернённой вещи с одним модом важен и свободный префикс или суффикс. Если качество обычной или волшебной вещи выше 20%, программа ищет вещи с таким же качеством или выше.</p>
+<p>Для редкой экипировки программа сравнивает суммарные характеристики, например здоровье и сопротивления. У колец, амулетов, поясов и луков учитываются свойства базы. Для части луков со стихийным уроном поиск сравнивает DPS, скорость атаки и шанс критического удара. В остальных случаях используются отдельные моды. У путевых камней сравниваются параметры карты. У скрижалей учитываются тип и явные моды. У уникальных скрижалей проверяется и название.</p>
+<p>Поиск на trade2 охватывает последние 7 дней. Для синей и редкой экипировки на ценнике видна меньшая из двух цен мгновенного выкупа у разных продавцов. При разнице более 10% перед ценой стоит <b>~</b>. Знак <b>*</b> означает, что продавец один. Наведите курсор на ценник, чтобы узнать возраст объявления. Эта цена не входит в суммы инвентаря, тайника и добычи.</p>
+<p><b>ID?</b> означает, что вещь ещё не опознана. <b>М?</b> означает, что программа не распознала мод. В обоих случаях автоматический поиск пропускается. Прочерк означает, что цены нет. Для остальных предметов обычно берётся медиана до пяти предложений. У валютной биржи отдельный расчёт.</p>
 </details>
 <details><summary>Обновить или очистить кэш цен</summary>
 <p>Откройте <b>Настройки → Цены → Кэш цен</b>. Проверьте лигу, обновите poe.ninja или очистите цены trade2. При обновлении тайника прежние цены видны до получения новых. Общая очистка сохраняет курсы Ange, содержимое вкладок и историю лимитов.</p>
@@ -166,10 +172,11 @@ details,div[id],h2{scroll-margin-top:20px} details:target>summary{color:#ffdeaa}
 <li>Запустите файл, подтвердите запрос Windows и пройдите установку. Перезагрузите компьютер, если установщик попросит.</li>
 <li>Откройте PoEhavshiy. В разделе <b>Лечение</b> включите <b>Геймпад</b> и назначьте кнопки фласок и навыка как в игре.</li></ol>
 <p>Если игра игнорирует второй контроллер, отключите физический геймпад, включите виртуальный в программе и снова подключите физический.</p></div></details>
+<details id="mouse-ru"><summary>Как назначить кнопку мыши</summary><p>Щёлкните по текущему назначению и нажмите нужную кнопку мыши в окне программы. Доступны ЛКМ, ПКМ, нажатие колеса и боковые M4 и M5. Esc отменяет выбор. Для фласок, навыка и инвентаря сверьте назначения с игрой.</p></details>
 <details id="loot-ru"><summary>Добыча и подбор предметов</summary>
 <p>В разделе <b>Добыча → Подбор предметов</b> выберите <b>При удержании</b> и зажмите F рядом с видимой подписью. В режиме <b>Автоматически</b> программа сама двигает курсор и нажимает на подписи. Радиус каждого режима настраивается отдельно. Сундуки и обыск тел можно отключать независимо. Для подбора нужны мышь и клавиатура. Чтобы остановить подбор, выберите <b>Выключен</b>.</p>
 <p>Включите <b>Добыча → Опознание при подборе</b>. Отметьте волшебные вещи, редкие или обе группы. Положите свитки мудрости в инвентарь. Проверьте, что клавиша инвентаря совпадает с игровой. По умолчанию это <b>I</b>.</p>
-<p>На карте остановитесь, отпустите клавиши и оставьте мышь неподвижной на 0,3 секунды. Программа откроет инвентарь, потратит по свитку на каждую новую вещь выбранной редкости и закроет его. Уникальные вещи и предметы, которые уже были в сумке, она пропустит. Если вы сами откроете инвентарь или смените локацию, очередь очистится.</p></details>
+<p>На карте остановитесь, отпустите клавиши и оставьте мышь неподвижной на 0,3 секунды. Программа откроет инвентарь один раз для всей очереди, потратит по свитку на каждую новую вещь выбранной редкости и закроет его. Движение мыши может прервать опознание. Уникальные вещи и предметы, которые уже были в сумке, программа пропустит. Если вы сами откроете инвентарь или смените локацию, очередь очистится.</p></details>
 <details id="dps-ru"><summary>Карта, опыт и DPS</summary>
 <p>В разделе <b>Map &amp; Atlas</b> отметьте нужные группы меток. Чтобы переместить карточку опыта, добычи или DPS, удерживайте назначенную в настройках клавишу и перетащите карточку. Оценка DPS учитывает потери здоровья и энергощита врагов, включая урон союзников. Избыточный урон не учитывается. Золотая строка показывает расчётный DPS навыка с текущими усилениями.</p></details>
 <details><summary>Инвентарь и тайник</summary>
