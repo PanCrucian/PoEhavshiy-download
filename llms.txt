@@ -1,0 +1,10 @@
+# PoEhavshiy
+
+> Бесплатный оверлей для Path of Exile 2 под Windows x64. Показывает цены, метки на карте и DPS. Поддерживает подбор добычи и автоматическое использование фласок.
+
+## Скачивание и справка
+
+- [Скачать PoEhavshiy.exe](https://pancrucian.github.io/PoEhavshiy-download/) - текущая версия и дата сборки.
+- [Инструкция](https://pancrucian.github.io/PoEhavshiy-download/guide.html) - настройка разделов и управление в игре.
+- [English guide](https://pancrucian.github.io/PoEhavshiy-download/guide.html#en) - setup and controls.
+- [Частые вопросы](https://pancrucian.github.io/PoEhavshiy-download/faq.html) - цены, курсы валют, DPS и карта.
