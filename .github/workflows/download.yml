@@ -47,7 +47,7 @@ jobs:
           fi
           display=$(date -d "$built" +%d.%m.%Y)
           mkdir site
-          cp logo.png site/
+          cp logo.png guide.html ignore.png site/
           sed -e "s/{{version}}/${tag#v}/g" -e "s/{{date}}/$built/g" -e "s/{{date_ru}}/$display/g" index.html > site/index.html
       - uses: actions/upload-pages-artifact@v4
         with:

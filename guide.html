@@ -1,0 +1,107 @@
+<!doctype html>
+<html lang="ru">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#141414">
+<link rel="icon" href="./logo.png?v=2" type="image/png">
+<title>PoEhavshiy · Как пользоваться?</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:radial-gradient(ellipse at 50% 0,#33261f,transparent 580px),#141414;color:#ded6cc;font:16px/1.58 system-ui,sans-serif}
+main{width:min(100%,760px);margin:auto;padding:28px 24px 70px}
+nav,nav a{display:flex;align-items:center;gap:12px}
+nav{justify-content:space-between;font-size:15px}
+nav img{width:48px;height:48px}
+a{color:#f1c68b;text-underline-offset:4px}
+a:hover,summary:hover{color:#ffdfb4}
+:focus-visible{outline:2px solid #ffdaaa;outline-offset:3px}
+h1{font:normal clamp(34px,6.6vw,52px)/1.08 Georgia,serif;color:#faf5eb;margin:42px 0 20px;text-wrap:balance}
+h2{font-size:19px;color:#faf5eb;margin:32px 0 8px}
+ol{padding-left:24px;margin:12px 0 26px}
+li{margin:7px 0;padding-left:4px}
+li::marker,summary::marker{color:#efb574}
+b{color:#fff3dd;font-weight:600}
+p{margin:0 0 14px}
+details{border-top:1px solid #493a30}
+details:last-of-type{border-bottom:1px solid #493a30}
+summary{cursor:pointer;color:#f1c68b;font-weight:600;padding:15px 0}
+details p{max-width:65ch}
+img.coin{vertical-align:middle;width:30px;height:30px;margin-right:5px}
+small{display:block;color:#bea995;margin:22px 0 12px}
+::selection{background:#85482d;color:white}
+#en{display:none}
+#en:target{display:block}
+#en:target~#ru{display:none}
+@media(max-width:480px){main{padding:18px 18px 42px}h1{margin-top:30px}nav img{width:38px;height:38px}}
+</style>
+<main>
+<section id="en" lang="en">
+<nav><a href="./"><img src="logo.png" alt="">PoEhavshiy</a><a href="#ru" lang="ru">Русский</a></nav>
+<h1>How to use it?</h1>
+<ol>
+<li><a href="./">Download PoEhavshiy.exe</a> and run it on Windows x64. No installation is required.</li>
+<li>Start Path of Exile 2 and enter an area. In <b>Settings</b>, check the league and language.</li>
+<li>In <b>Healing</b>, match the keys to your game and set a pause key. Turn on the sections you need.</li>
+</ol>
+<h2>Price checks</h2>
+<p>Open your inventory, stash, vendor or Ritual window. Click the gold coins to show or hide prices. Enable trade2 in the corresponding section to search for missing prices.</p>
+<small>From version 1.0.65</small>
+<details open><summary><img class="coin" src="ignore.png" alt="">Skip an item everywhere</summary>
+<p>Click the crossed-out coins beside the price button. Click an item to exclude it, or click it again to restore searches. Excluded items have a red marker while selecting. Press <b>Esc</b> to finish.</p>
+<p>The rule covers the same base and rarity. Unique items are matched by artwork. In <b>Settings → Trade2 exclusions</b>, search by name and choose <b>Restore</b>. Local prices can still appear.</p></details>
+<details><summary>Limit Ritual searches</summary>
+<p>In <b>Ritual</b>, enable trade2. Choose <b>None</b>, then select the groups you want, for example Omens and Sacred Bloom. Other sections keep their own settings. The site sets request limits. Wait for the countdown before refreshing.</p></details>
+<details><summary>What does a price mean?</summary>
+<p>Magic equipment uses its base and rarity. Rare equipment uses combined stats such as total life and resistances. Waystones use their positive map properties. Tablets use explicit modifiers with the rolled values as minimums.</p>
+<p>For equipment, the estimate uses the lower median of up to five of the cheapest offers within twice the lowest price. A single offer is insufficient. Check the listings before trading.</p></details>
+<h2>During play</h2>
+<details><summary>Healing and Xbox</summary>
+<p>Select a resource and move the threshold slider. For a flask that consumes all charges, choose <b>When fully charged</b>. For Karui Artefacts choose <b>No Guard</b> on the mana flask. It works with zero mana when Guard is down and an enemy is nearby.</p>
+<p>Xbox auto presses require ViGEmBus. Match the buttons to the game. A game using only player one may ignore a second controller.</p></details>
+<details><summary>Loot and item pickup</summary>
+<p>In <b>Loot → Item pickup</b>, start with <b>Hold key</b> and hold F near a visible label. <b>Automatic</b> moves the cursor and clicks for you. Each mode has a separate radius. Chests and searchable bodies have separate switches. Use mouse and keyboard mode. Choose <b>Off</b> to stop.</p></details>
+<details><summary>Map, experience and DPS</summary>
+<p>Choose marker groups in <b>Map</b>. Drag the experience, loot and DPS cards with the key set in Settings. <b>DPS meter</b> estimates enemy life and shield lost, including allied damage and excluding overkill. The gold line shows the selected skill with current buffs.</p></details>
+<details><summary>Inventory and stash</summary>
+<p>Mark cells to keep in <b>Inventory</b> before using the stash button. Open the stash to see tab totals. The chest in the stash header scans tabs. Closing the window stops the scan.</p></details>
+<details><summary>Expedition, Essence and NPC</summary>
+<p>Choose a currency and tag size in each section. Open the Expedition reward list or a vendor window to see prices. For essences, approach the monolith and keep its label visible. For currency exchange rates, open the exchange and use the coins button to start or stop scanning.</p></details>
+<details><summary>Missing overlays or prices</summary>
+<p>Put the game in front, close full-screen panels and check the section switch. Map markers only appear outside safe areas. For prices check the league, coins button, trade2 setting, exclusions and request limits. Some items have no comparable offers.</p></details>
+</section>
+<section id="ru">
+<nav><a href="./"><img src="logo.png" alt="">PoEhavshiy</a><a href="#en" lang="en">English</a></nav>
+<h1>Как пользоваться?</h1>
+<ol>
+<li><a href="./">Скачайте PoEhavshiy.exe</a> и запустите в Windows x64. Установка не нужна.</li>
+<li>Запустите Path of Exile 2 и войдите в локацию. В <b>Настройках</b> проверьте лигу и язык.</li>
+<li>В разделе <b>Лечение</b> сверьте клавиши с раскладкой игры и назначьте паузу. Включите нужные разделы.</li>
+</ol>
+<h2>Оценка предметов</h2>
+<p>Откройте инвентарь, тайник, магазин NPC или окно ритуала. Нажмите на золотые монеты, чтобы показать или скрыть цены. Для поиска недостающих цен включите trade2 в нужном разделе.</p>
+<small>Начиная с версии 1.0.65</small>
+<details open><summary><img class="coin" src="ignore.png" alt="">Исключить предмет из поиска</summary>
+<p>Нажмите на перечёркнутые монеты рядом с кнопкой цен. Выберите предмет. В режиме выбора исключения отмечены красным. Повторный клик по предмету вернёт поиск. Для выхода нажмите <b>Esc</b>.</p>
+<p>Исключение действует во всех разделах на ту же базу и редкость. Для уникальных вещей учитывается изображение. В разделе <b>Настройки → Исключения trade2</b> найдите предмет и нажмите <b>Вернуть</b>. Известные локальные цены могут остаться на экране.</p></details>
+<details><summary>Ограничить запросы в ритуале</summary>
+<p>В разделе <b>Ритуал</b> включите trade2. Нажмите <b>Снять все</b> и отметьте нужные группы, например Знамения и Sacred Bloom. В остальных разделах действуют свои настройки. Если сайт временно ограничил запросы, дождитесь окончания отсчёта.</p></details>
+<details><summary>Как читать цены</summary>
+<p>Для синих вещей поиск учитывает базу и редкость. Для редких предметов сравниваются в том числе суммарные свойства, например здоровье и сопротивления. Для путевых камней учитываются положительные параметры карты, для скрижалей каждый явный модификатор ищется со значением не ниже указанного на предмете.</p>
+<p>Для экипировки из пяти самых дешёвых предложений программа оставляет те, что не дороже двойной минимальной цены. Из них выбирает среднее по порядку, при чётном количестве берёт меньшее из двух центральных. Одного предложения для оценки недостаточно. Перед продажей проверьте объявления.</p></details>
+<h2>Во время игры</h2>
+<details><summary>Лечение и Xbox</summary>
+<p>Выберите ресурс и задайте порог ползунком. Для фласки, которая расходует все заряды, выберите <b>При полном заряде</b>. Для Karui Artefacts задайте мановой фласке условие <b>Нет Guard</b>. Оно работает даже при нулевой мане, если защита спала и рядом есть враги.</p>
+<p>Для автонажатий Xbox нужен ViGEmBus. Сверьте кнопки с раскладкой игры. Если игра принимает команды только от первого контроллера, нажатия со второго могут не сработать.</p></details>
+<details><summary>Добыча и подбор предметов</summary>
+<p>В разделе <b>Добыча → Подбор предметов</b> выберите <b>При удержании</b> и зажмите F рядом с видимой подписью. В режиме <b>Автоматически</b> программа сама двигает курсор и нажимает на подписи. Радиус каждого режима настраивается отдельно. Сундуки и обыск тел можно отключать независимо. Для подбора нужны мышь и клавиатура. Чтобы остановить подбор, выберите <b>Выключен</b>.</p></details>
+<details><summary>Карта, опыт и DPS</summary>
+<p>В разделе <b>Карта</b> отметьте нужные группы меток. Чтобы переместить карточку опыта, добычи или DPS, удерживайте назначенную в настройках клавишу и перетащите карточку. Оценка DPS учитывает потери здоровья и энергощита врагов, включая урон союзников. Избыточный урон не учитывается. Золотая строка показывает расчётный DPS навыка с текущими усилениями.</p></details>
+<details><summary>Инвентарь и тайник</summary>
+<p>В разделе <b>Инвентарь</b> отметьте ячейки, предметы из которых нужно оставить. Откройте тайник и нажмите на сундук рядом с инвентарём. Кнопка с сундуком в заголовке тайника перебирает вкладки для оценки. Закройте окно, чтобы остановить перебор.</p></details>
+<details><summary>Экспедиция, сущности и NPC</summary>
+<p>Выберите валюту и размер ценников в каждом разделе. Откройте список наград экспедиции или магазин NPC. Для оценки сущностей подойдите к монолиту и оставьте его подпись видимой. В окне обмена валют кнопка с монетами запускает и останавливает сбор курсов.</p></details>
+<details><summary>Пропали метки или цены</summary>
+<p>Вернитесь в окно игры, закройте полноэкранные панели и проверьте переключатель раздела. Метки карты скрыты в городе и убежище. Для цен проверьте лигу, кнопку с монетами, поиск на trade2, исключения и таймер запросов. Иногда на рынке нет похожих предметов.</p></details>
+</section>
+</main>
+</html>
