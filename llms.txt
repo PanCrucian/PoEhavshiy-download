@@ -13,8 +13,8 @@
 ## Настройки
 
 - [Map & Atlas](https://pancrucian.github.io/PoEhavshiy-download/guide.html#atlas-ru) - навигатор атласа, цитадели, Corrupted Nexus, награды и подсказки.
-- [Цены](https://pancrucian.github.io/PoEhavshiy-download/guide.html#prices-ru) - poe.ninja, trade2, курсы Ange, исключения и кэш цен.
+- [Цены](https://pancrucian.github.io/PoEhavshiy-download/guide.html#prices-ru) - poe.ninja, trade2, курсы Ange, исключения и кэш цен. Для оценки синей и редкой экипировки нужны два продавца за последние 48 часов.
 - [Лечение](https://pancrucian.github.io/PoEhavshiy-download/guide.html#healing-ru) - пороги в процентах и единицах, автонажатия фласок и навыка.
 - [Геймпад](https://pancrucian.github.io/PoEhavshiy-download/guide.html#gamepad-ru) - XInput и драйвер ViGEmBus.
-- [Добыча](https://pancrucian.github.io/PoEhavshiy-download/guide.html#loot-ru) - подбор предметов и оценка добычи.
+- [Добыча](https://pancrucian.github.io/PoEhavshiy-download/guide.html#loot-ru) - подбор и опознание новых волшебных и редких предметов свитками мудрости.
 - [DPS и опыт](https://pancrucian.github.io/PoEhavshiy-download/guide.html#dps-ru) - расчётный DPS навыка и оценка урона по потерям здоровья и энергощита врагов.
