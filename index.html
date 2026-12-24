@@ -2,17 +2,17 @@
 <html lang="ru">
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="theme-color" content="#141414">
+<meta name="theme-color" content="#100f0e">
 <link rel="icon" href="./logo.png?v=2" type="image/png">
 <title>PoEhavshiy {{version}} · Скачать оверлей для Path of Exile 2</title>
 <link rel="canonical" href="https://pancrucian.github.io/PoEhavshiy-download/">
-<meta name="description" content="Бесплатный оверлей для PoE 2 на Windows x64. Показывает цены предметов, DPS и метки на карте. Подбирает добычу и использует фласки.">
+<meta name="description" content="Бесплатный оверлей для PoE 2 на Windows x64. Навигатор атласа, цены наград, автоподбор, фласки и DPS. Скачайте PoEhavshiy.exe без установки.">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://pancrucian.github.io/PoEhavshiy-download/">
 <meta property="og:title" content="PoEhavshiy {{version}} · Скачать оверлей для Path of Exile 2">
-<meta property="og:description" content="Бесплатный оверлей для PoE 2 на Windows x64. Показывает цены предметов, DPS и метки на карте. Подбирает добычу и использует фласки.">
-<meta property="og:image" content="https://pancrucian.github.io/PoEhavshiy-download/logo.png">
-<meta name="twitter:card" content="summary">
+<meta property="og:description" content="Бесплатный оверлей для PoE 2 на Windows x64. Навигатор атласа, цены наград, автоподбор, фласки и DPS. Скачайте PoEhavshiy.exe без установки.">
+<meta property="og:image" content="https://pancrucian.github.io/PoEhavshiy-download/hero.webp">
+<meta name="twitter:card" content="summary_large_image">
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -20,6 +20,12 @@
   "@type": "SoftwareApplication",
   "name": "PoEhavshiy",
   "softwareVersion": "{{version}}",
+  "description": "Бесплатный оверлей для Path of Exile 2 с навигатором атласа, оценкой предметов, подбором добычи и управлением фласками.",
+  "dateModified": "{{date}}",
+  "softwareHelp": "https://pancrucian.github.io/PoEhavshiy-download/guide.html",
+  "releaseNotes": "https://github.com/PanCrucian/PoEhavshiy-download/releases/latest",
+  "screenshot": "https://pancrucian.github.io/PoEhavshiy-download/views/1.webp",
+  "featureList": ["Atlas Navigator", "Оценка наград", "Подбор предметов", "Условия для фласок", "DPS и опыт"],
   "operatingSystem": "Windows x64",
   "applicationCategory": "UtilitiesApplication",
   "isAccessibleForFree": true,
@@ -37,42 +43,125 @@
 }
 </script>
 <style>
+:root{color-scheme:dark;--base:#100f0e;--gold:#edbd78;--soft:#c5b9ab;--line:#42372a;--paper:#fff1d8;--serif:Georgia,'Times New Roman',serif}
 *{box-sizing:border-box}
-body{margin:0;min-height:100svh;display:grid;place-items:center;background:radial-gradient(ellipse at 50% 10%,#2f2520,transparent 65%),#141414;color:#faf5eb;font:17px/1.55 system-ui,sans-serif}
-main{width:min(100%,590px);padding:40px 24px;text-align:center}
-img{display:block;margin:0 auto 18px}
-h1{font:normal clamp(40px,10vw,72px)/1.1 Georgia,serif;margin:16px 0}
-p{color:#d1c8bd;margin:0 auto 32px;max-width:475px;text-wrap:balance}
-small{color:#c0afa1;font-size:14px}
-a{color:#f1c68b;text-underline-offset:4px}
-a:hover{color:#ffdaaa}a:focus-visible{outline:3px solid white;outline-offset:4px}
-.download{display:block;width:fit-content;margin:18px auto 10px;padding:15px 28px;border-radius:9px;background:#f1c68b;color:#291b0d;font-weight:650;text-decoration:none}
-.download:hover{background:#ffdaaa;color:#291b0d}
-footer{margin-top:22px;font-size:15px;line-height:1.9;text-wrap:balance}
-nav{color:#d1c8bd}
-nav a{display:inline-block;padding:1px 3px}
-.thanks{margin-top:12px;line-height:1.5}
-.redux{display:block;line-height:1.55;max-width:390px;margin:26px auto 0;padding-top:20px;border-top:1px solid #554235;text-decoration:none}
-.redux strong{font:normal 23px/1.3 Georgia,serif}
-.redux span{display:block;margin-top:6px;color:#d1c8bd;font-size:15px;text-wrap:balance}
-.redux:hover strong,.redux:focus-visible strong{text-decoration:underline}
-@media(max-width:480px),(max-height:740px){main{padding:24px 18px}img{width:88px;height:88px;margin-bottom:12px}p{margin-bottom:20px}.redux{margin-top:18px;padding-top:16px}}
+body,h1,h2,h3,p,figure{margin:0}
+body{background:var(--base);color:var(--paper);font:16px/1.55 system-ui,sans-serif}
+a{color:inherit;text-decoration:none;text-underline-offset:5px}
+a:hover,summary:hover{color:#ffce85}
+a:focus-visible,summary:focus-visible,button:focus-visible{outline:2px solid #fff3ae;outline-offset:4px}
+.wrap{width:min(1160px,88%);margin:auto}
+header{background:#0d0c0b;border-bottom:1px solid var(--line)}
+header .wrap,nav,.brand,.links,.actions,.meta,.bottom{display:flex;align-items:center}
+header .wrap,.bottom{justify-content:space-between}
+header .wrap{min-height:78px;gap:24px}
+.brand{font:24px var(--serif);gap:12px}
+.brand img{width:44px;height:44px}
+nav,.links{gap:clamp(16px,2.4vw,36px);font-size:15px}
+nav{color:#e4d9c8}
+.links{color:var(--gold)}
+.hero{position:relative;isolation:isolate;overflow:hidden;background:#070605;border-bottom:1px solid #624622}
+.hero:before{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(90deg,rgba(8,7,5,.3),transparent 62%),url(hero.webp) center center/cover no-repeat;max-width:1840px;margin:auto;mask-image:linear-gradient(90deg,transparent 0,#000 6%,#000 94%,transparent 100%)}
+.hero .wrap{min-height:clamp(478px,40.5vw,715px);display:flex;flex-direction:column;justify-content:center;align-items:flex-start;padding:64px 0}
+.eyebrow{display:flex;align-items:center;gap:13px;font-size:13px;letter-spacing:2.6px;font-weight:650;text-transform:uppercase;color:var(--gold)}
+.eyebrow:before{content:"";width:32px;height:1px;background:currentColor}
+h1{font:normal clamp(60px,7vw,107px)/1.07 var(--serif);letter-spacing:-.055em;margin:12px 0 17px}
+.lead{font-size:clamp(17px,1.32vw,20px);color:#e2d7c6;max-width:min(48%,505px);text-wrap:pretty;line-height:1.55}
+.actions{margin:32px 0 15px;gap:24px}
+.download{display:inline-flex;align-items:center;justify-content:center;gap:12px;padding:15px 23px;border:1px solid #ffdc9b;background:linear-gradient(#ffda98,#e8aa58);border-radius:5px;color:#271705;font-weight:700;box-shadow:0 3px 20px #0006}
+.download:hover{background:#ffe0a2;color:#1b1005}
+.actions span,.meta{font-size:14px;color:var(--soft)}
+.meta{gap:10px;flex-wrap:wrap}
+.meta a,.textlink{color:var(--gold);text-decoration:underline;text-decoration-color:#937047}
+.meta a:hover,.textlink:hover{text-decoration-color:currentColor}
+.features{display:grid;grid-template-columns: minmax(0, .85fr) minmax(0,1.15fr);align-items:start;gap:8%;padding:clamp(44px,5vw,82px) 0}
+h2{font:normal clamp(30px,3vw,46px)/1.2 var(--serif);letter-spacing:-.03em}
+.features h2{margin-bottom:24px}
+details{border-top:1px solid var(--line)}
+details:last-of-type{border-bottom:1px solid var(--line)}
+summary{display:flex;gap:15px;align-items:center;cursor:pointer;list-style:none;padding:17px 0;font-weight:580;font-size:18px}
+summary::-webkit-details-marker{display:none}
+summary:after{content:"+";margin-left:auto;color:var(--gold);font:22px var(--serif)}
+details[open] summary:after{content:"−"}
+details[open] summary{color:var(--gold)}
+details p{color:var(--soft);margin:0 0 12px;text-wrap:pretty}
+details .textlink{display:inline-block;margin-bottom:21px;font-size:15px}
+.preview{margin-top:5px}
+.preview img{display:block;width:100%;height:auto;border-radius:9px;border:1px solid #524637;box-shadow:0 16px 36px #0006}
+figcaption{display:flex;justify-content:space-between;font-size:13px;color:var(--soft);gap:8px;margin-top:12px}
+figcaption a{color:var(--gold)}
+.community{background:#191511;border-block:1px solid var(--line)}
+.community .wrap{display:grid;grid-template-columns:1fr 1fr;gap:10%;padding:40px 0}
+h3{font:normal 27px/1.3 var(--serif)}
+.community p,footer p{color:var(--soft);margin:10px 0 14px}
+.community .links{flex-wrap:wrap;gap:8px 20px}
+footer{padding:30px 0}
+.bottom{gap:28px;font-size:14px;color:var(--soft)}
+.bottom a{color:var(--gold)}
+.bottom span{flex:1}
+.bottom .links{font-size:14px}
+@media(min-width:1841px){.hero:before{background-size:100% auto}}
+@media(max-width:1050px){.wrap{width:91%}.hero:before{background-position:56% center}.actions{gap:12px;align-items:flex-start;flex-direction:column;margin:22px 0 10px}.hero .wrap{padding:45px 0}.features{gap:5%}.preview{align-self:center}.brand{font-size:21px}.links,nav{font-size:14px}.lead{max-width:49%}}
+@media(max-width:790px){header .wrap{min-height:64px;gap:12px}.brand img{width:36px;height:36px}.brand{font-size:20px;gap:7px}header .links{display:none}.hero:before{background-position:63% center}.hero .wrap{min-height:410px;padding:34px 0}h1{font-size:clamp(43px,8vw,60px)}.lead{font-size:16px;max-width:53%}.download{font-size:15px;padding:13px 15px}.meta{font-size:13px}.features{display:block}.preview{margin:28px auto 0;max-width:590px}.community .wrap{grid-template-columns:1fr;gap:32px}.bottom{align-items:flex-start;gap:12px;flex-direction:column}.bottom span{max-width:450px}}
+@media(max-width:610px){.wrap{width:calc(100% - 36px)}header .wrap{min-height:58px}.brand{font-size:19px}.brand img{width:32px;height:32px}nav{gap:14px;font-size:13px}nav a:first-child{display:none}.hero:before{height:clamp(216px,62vw,330px);background-image:linear-gradient(to left,#0c0a08 10%,transparent 23%),url(hero.webp);background-size:100% 100%,auto 100%;background-position:center,calc(50% - clamp(115px,33vw,176px)) top;mask-image:linear-gradient(#000 76%,transparent);inset:0 0 auto}.hero .wrap{padding:clamp(213px,58vw,312px) 0 30px;align-items:center;text-align:center}.hero{background:#0c0a08}.eyebrow{font-size:11px;letter-spacing:2px;gap:10px}.eyebrow:after{content:"";width:32px;height:1px;background:currentColor}h1{font-size:clamp(48px,13.7vw,72px);margin:7px 0 12px}.lead{max-width:400px;text-wrap:balance;font-size:16px}.actions{align-items:center;gap:10px;margin:22px 0 6px;width:100%}.download{width:min(100%,340px);font-size:16px;padding:14px}.actions span,.meta{font-size:13px}.meta{justify-content:center;gap:6px}.features{padding:34px 0}.features h2{margin-bottom:17px}summary{font-size:17px;padding:15px 0}.community .wrap{padding:30px 0}.bottom .links{flex-wrap:wrap}figcaption{font-size:12px}}
+@media(max-width:360px){.brand{font-size:17px}nav{font-size:12px;gap:9px}.wrap{width:calc(100% - 26px)}}
 </style>
+<body id="top">
+<header><div class="wrap">
+<a class="brand" href="./"><img src="logo.png" width="44" height="44" alt="">PoEhavshiy</a>
+<nav aria-label="Справка"><a href="#features">Возможности</a><a href="guide.html">Инструкция</a><a href="faq.html">Вопросы</a></nav>
+<div class="links"><a href="https://t.me/PoEhavshiyApp" target="_blank" rel="noopener">Канал ↗</a><a href="https://t.me/PoEhavshiyAppChat" target="_blank" rel="noopener">Чат ↗</a></div>
+</div></header>
 <main>
-<img src="./logo.png?v=2" width="112" height="112" alt="">
-<small>PATH OF EXILE 2</small>
+<section class="hero"><div class="wrap">
+<div class="eyebrow">Path of Exile 2</div>
 <h1>PoEhavshiy</h1>
-<p>Подбор предметов, автоматическое использование фласок, метки на карте, цены предметов и DPS-метр.</p>
-<div><a href="https://github.com/PanCrucian/PoEhavshiy-download/releases/latest">Версия {{version}}</a> · Сборка от <time datetime="{{date}}">{{date_ru}}</time></div>
-<a class="download" href="https://github.com/PanCrucian/PoEhavshiy-download/releases/latest/download/PoEhavshiy.exe">Скачать PoEhavshiy.exe ↓</a>
-<small>Windows x64 · Без установки</small>
-<footer><a href="./guide.html">Как пользоваться?</a> · <a href="./faq.html">Частые вопросы</a>
-<nav aria-label="Telegram">Telegram · <a href="https://t.me/PoEhavshiyApp" target="_blank" rel="noopener noreferrer">Канал ↗</a> · <a href="https://t.me/PoEhavshiyAppChat" target="_blank" rel="noopener noreferrer">Чат ↗</a></nav>
-<a href="https://docs.google.com/spreadsheets/d/1IPBVF8Qj69og7ALs3V2QbhYcRwdOfOgHSmFqltawN6c/edit?gid=0#gid=0" target="_blank" rel="noopener noreferrer">Оставить пожелание в Google Таблицах ↗</a>
-<div class="thanks"><a href="https://boosty.to/pancrucian" target="_blank" rel="noopener noreferrer">Поблагодарить разработчика на Boosty ↗</a><br><small>Все функции остаются бесплатны. Это просто "Спасибо"</small></div>
-<a class="redux" href="https://github.com/Gineticus/PoeRedux" target="_blank" rel="noopener noreferrer">
-<strong>PoeRedux ↗</strong>
-<span>PoE Smoother для PoE 1 и 2. Позволяет убрать лишние эффекты, настроить свет и миникарту.</span>
-</a></footer>
+<p class="lead">Бесплатный оверлей для PoE 2. Прокладывает маршруты по атласу, показывает цены и DPS, подбирает добычу и использует фласки.</p>
+<div class="actions"><a class="download" href="https://github.com/PanCrucian/PoEhavshiy-download/releases/latest/download/PoEhavshiy.exe"><svg aria-hidden="true" width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12m-5-5 5 5 5-5M4 16v4h16v-4"/></svg>Скачать PoEhavshiy.exe</a><span>Windows x64 · Без установки</span></div>
+<div class="meta"><a href="https://github.com/PanCrucian/PoEhavshiy-download/releases/latest">Версия {{version}}</a> · <time datetime="{{date}}">Сборка от {{date_ru}}</time></div>
+</div></section>
+<section class="wrap features" id="features" aria-labelledby="feat-title">
+<div>
+<h2 id="feat-title">Возможности</h2>
+<details name="features" data-view="1" open><summary>Карта и навигатор атласа</summary>
+<p>Выберите цитадель, аномалию или Corrupted Nexus. Навигатор покажет путь по доступным картам. Наведите курсор на цель, чтобы увидеть возможные награды и их цены.</p>
+<a class="textlink" href="guide.html#atlas-ru">Как построить маршрут</a></details>
+<details name="features" data-view="0"><summary>Фласки и навыки</summary>
+<p>Задайте условие для каждой фласки и навыка. Например, используйте фласку здоровья при 2 000 HP и ниже, а фласку маны при 30% запаса и ниже.</p>
+<a class="textlink" href="guide.html#healing-ru">Настроить лечение</a></details>
+<details name="features" data-view="7"><summary>Подбор и учёт добычи</summary>
+<p>Подбирайте предметы по удержанию клавиши или автоматически в заданном радиусе. Счётчик покажет стоимость добычи за карту и за час.</p>
+<a class="textlink" href="guide.html#loot-ru">Выбрать режим подбора</a></details>
+<details name="features" data-view="3"><summary>Цены предметов и наград</summary>
+<p>Сравнивайте цены в инвентаре, тайнике, магазинах и ритуале. Для ритуала выберите группы предметов, для поиска на trade2.</p>
+<a class="textlink" href="guide.html#prices-ru">Как работает оценка</a></details>
+<details name="features" data-view="11"><summary>DPS и опыт</summary>
+<p>Следите за уроном в бою и за тем, как баффы меняют расчётный DPS навыка. Счётчик опыта подскажет, сколько осталось до следующего уровня.</p>
+<a class="textlink" href="guide.html#dps-ru">Как читать показатели</a></details>
+</div>
+<figure class="preview"><a id="zoom" href="views/1.webp" target="_blank" rel="noopener"><img id="screen" src="views/1.webp" width="1440" height="1336" alt="Настройки карты и навигатора атласа" loading="lazy"></a>
+<figcaption><span>Пример настроек · <span id="view">Карта и навигатор атласа</span></span><a id="large" href="views/1.webp" target="_blank" rel="noopener">Увеличить ↗</a></figcaption></figure>
+</section>
+<section class="community"><div class="wrap">
+<div><h3>Сообщество в Telegram</h3><p>В канале выходят новые версии. В чате можно задать вопрос и обсудить настройки.</p>
+<div class="links"><a class="textlink" href="https://t.me/PoEhavshiyApp" target="_blank" rel="noopener">Канал ↗</a><a class="textlink" href="https://t.me/PoEhavshiyAppChat" target="_blank" rel="noopener">Чат ↗</a>
+<a class="textlink" href="https://docs.google.com/spreadsheets/d/1IPBVF8Qj69og7ALs3V2QbhYcRwdOfOgHSmFqltawN6c/edit?gid=0#gid=0" target="_blank" rel="noopener">Оставить пожелание ↗</a></div></div>
+<div><h3>Спасибо разрабу</h3><p>Все функции остаются бесплатны. Это просто "Спасибо"</p><a class="textlink" href="https://boosty.to/pancrucian" target="_blank" rel="noopener">Поблагодарить на Boosty ↗</a></div>
+</div></section>
 </main>
-</html>
+<footer class="wrap bottom"><a href="https://github.com/Gineticus/PoeRedux" target="_blank" rel="noopener">PoeRedux ↗</a><span>PoE Smoother для PoE 1 и 2. Настройка эффектов, света и миникарты.</span><div class="links"><a href="guide.html#en" lang="en">English guide</a><a href="#top">Наверх ↑</a></div></footer>
+<script>
+const picture=document.getElementById("screen")
+const topics=[...document.querySelectorAll("details[data-view]")]
+for(const topic of topics) topic.addEventListener("toggle",()=>{
+  if(!topic.open) return
+  const path="views/"+topic.dataset.view+".webp"
+  const title=topic.querySelector("summary").textContent
+  for(const other of topics) if(other!==topic) other.open=false
+  picture.src=path
+  picture.alt="Настройки PoEhavshiy · "+title
+  document.getElementById("view").textContent=title
+  for(const id of ["large","zoom"]) document.getElementById(id).href=path
+})
+</script>
+</body></html>

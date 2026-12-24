@@ -1,10 +1,20 @@
 # PoEhavshiy
 
-> Бесплатный оверлей для Path of Exile 2 под Windows x64. Показывает цены, метки на карте и DPS. Поддерживает подбор добычи и автоматическое использование фласок.
+> Бесплатный оверлей для Path of Exile 2 на Windows x64. Версия {{version}}, дата сборки {{date}}. Запускается без установки. Интерфейс на русском и английском языках.
 
 ## Скачивание и справка
 
-- [Скачать PoEhavshiy.exe](https://pancrucian.github.io/PoEhavshiy-download/) - текущая версия и дата сборки.
-- [Инструкция](https://pancrucian.github.io/PoEhavshiy-download/guide.html) - настройка разделов и управление в игре.
-- [English guide](https://pancrucian.github.io/PoEhavshiy-download/guide.html#en) - setup and controls.
-- [Частые вопросы](https://pancrucian.github.io/PoEhavshiy-download/faq.html) - цены, курсы валют, DPS и карта.
+- [Сайт и актуальная версия](https://pancrucian.github.io/PoEhavshiy-download/)
+- [Скачать EXE](https://github.com/PanCrucian/PoEhavshiy-download/releases/latest/download/PoEhavshiy.exe)
+- [Инструкция](https://pancrucian.github.io/PoEhavshiy-download/guide.html)
+- [English guide](https://pancrucian.github.io/PoEhavshiy-download/guide.html#en)
+- [Частые вопросы](https://pancrucian.github.io/PoEhavshiy-download/faq.html)
+
+## Настройки
+
+- [Map & Atlas](https://pancrucian.github.io/PoEhavshiy-download/guide.html#atlas-ru) - навигатор атласа, цитадели, Corrupted Nexus, награды и подсказки.
+- [Цены](https://pancrucian.github.io/PoEhavshiy-download/guide.html#prices-ru) - poe.ninja, trade2, курсы Ange, исключения и кэш цен.
+- [Лечение](https://pancrucian.github.io/PoEhavshiy-download/guide.html#healing-ru) - пороги в процентах и единицах, автонажатия фласок и навыка.
+- [Геймпад](https://pancrucian.github.io/PoEhavshiy-download/guide.html#gamepad-ru) - XInput и драйвер ViGEmBus.
+- [Добыча](https://pancrucian.github.io/PoEhavshiy-download/guide.html#loot-ru) - подбор предметов и оценка добычи.
+- [DPS и опыт](https://pancrucian.github.io/PoEhavshiy-download/guide.html#dps-ru) - расчётный DPS навыка и оценка урона по потерям здоровья и энергощита врагов.
