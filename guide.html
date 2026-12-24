@@ -50,9 +50,10 @@ img.coin{vertical-align:middle;width:30px;height:30px;margin-right:5px}
 small{display:block;color:#bea995;margin:22px 0 12px}
 ::selection{background:#85482d;color:white}
 #en{display:none}
-#en:target{display:block}
-#en:target~#ru{display:none}
+#en:target,#en:has(:target){display:block}
+#en:target~#ru,#en:has(:target)~#ru{display:none}
 @media(max-width:480px){main{padding:18px 18px 42px}h1{margin-top:30px}nav img{width:38px;height:38px}}
+details:has(:target){scroll-margin-top:16px} code{overflow-wrap:anywhere}
 </style>
 <main>
 <section id="en" lang="en">
@@ -75,9 +76,14 @@ small{display:block;color:#bea995;margin:22px 0 12px}
 <p>From 1.0.66, magic items match the base, rarity and every explicit modifier with its roll. Rare gear uses combined stats such as life and resistances. Waystones also use their positive map properties. Tablets match the base type and explicit modifiers. Unique tablets also match their name.</p>
 <p>Item searches use Instant Buyout. Repeated offers from the same seller are grouped. The estimate uses the first five rows in trade2 order, or fewer if there are fewer results. It shows the median after currency conversion. For an even count it averages the middle two prices. A tilde (~) marks a single offer. Bulk exchange rates use a separate calculation.</p>
 <h2>During play</h2>
-<details><summary>Healing and Xbox</summary>
+<details><summary>Healing and gamepad controls</summary>
 <p>Select a resource and move the threshold slider. For a flask that consumes all charges, choose <b>When fully charged</b>. For Karui Artefacts choose <b>No Guard</b> on the mana flask. It works with zero mana when Guard is down and an enemy is nearby.</p>
-<p>Xbox auto presses require ViGEmBus. Match the buttons to the game. A game using only player one may ignore a second controller.</p></details>
+<div id="gamepad-en"><p><b>Gamepad setup</b></p>
+<p>Automatic button presses require one XInput gamepad and the ViGEmBus virtual controller driver. The developer has archived the project.</p>
+<ol><li>Close PoEhavshiy. Open the official <a href="https://github.com/nefarius/ViGEmBus/releases/tag/v1.22.0">ViGEmBus 1.22.0 ↗</a> release and download <code>ViGEmBus_1.22.0_x64_x86_arm64.exe</code> under <b>Assets</b>.</li>
+<li>Run the installer, approve the Windows prompt and follow the setup wizard. Restart Windows if prompted.</li>
+<li>Open PoEhavshiy, enable <b>Gamepad</b> under <b>Healing</b> and match the flask and skill buttons to your in-game bindings.</li></ol>
+<p>If the game ignores the second controller, disconnect your physical gamepad, enable the virtual controller first, then reconnect your gamepad.</p></div></details>
 <details><summary>Loot and item pickup</summary>
 <p>In <b>Loot → Item pickup</b>, start with <b>Hold key</b> and hold F near a visible label. <b>Automatic</b> moves the cursor and clicks for you. Each mode has a separate radius. Chests and searchable bodies have separate switches. Use mouse and keyboard mode. Choose <b>Off</b> to stop.</p></details>
 <details><summary>Map, experience and DPS</summary>
@@ -110,9 +116,14 @@ small{display:block;color:#bea995;margin:22px 0 12px}
 <p>С версии 1.0.66 для синих вещей учитываются база, редкость и все явные моды с их значениями. Для редких вещей сравниваются и суммарные характеристики, например здоровье и сопротивления. Для путевых камней важны положительные параметры карты. У скрижалей учитываются тип и явные моды, у уникальных скрижалей также название.</p>
 <p>При поиске предметов программа выбирает мгновенный выкуп, объединяет повторные предложения продавца и берёт до пяти первых строк выдачи trade2. На ценнике видна медиана после пересчёта валют. При чётном количестве это среднее двух центральных цен. Знак ~ означает, что есть только одно предложение. Для валютной биржи действует отдельный расчёт.</p>
 <h2>Во время игры</h2>
-<details><summary>Лечение и Xbox</summary>
+<details><summary>Лечение и геймпад</summary>
 <p>Выберите ресурс и задайте порог ползунком. Для фласки, которая расходует все заряды, выберите <b>При полном заряде</b>. Для Karui Artefacts задайте мановой фласке условие <b>Нет Guard</b>. Оно работает даже при нулевой мане, если защита спала и рядом есть враги.</p>
-<p>Для автонажатий Xbox нужен ViGEmBus. Сверьте кнопки с раскладкой игры. Если игра принимает команды только от первого контроллера, нажатия со второго могут не сработать.</p></details>
+<div id="gamepad-ru"><p><b>Настройка геймпада</b></p>
+<p>Для автонажатий нужны один геймпад с поддержкой XInput и драйвер виртуального контроллера ViGEmBus. Разработчик перенёс проект в архив.</p>
+<ol><li>Закройте PoEhavshiy. На странице разработчика <a href="https://github.com/nefarius/ViGEmBus/releases/tag/v1.22.0">ViGEmBus 1.22.0 ↗</a> в разделе <b>Assets</b> скачайте <code>ViGEmBus_1.22.0_x64_x86_arm64.exe</code>.</li>
+<li>Запустите файл, подтвердите запрос Windows и пройдите установку. Перезагрузите компьютер, если установщик попросит.</li>
+<li>Откройте PoEhavshiy. В разделе <b>Лечение</b> включите <b>Геймпад</b> и назначьте кнопки фласок и навыка как в игре.</li></ol>
+<p>Если игра игнорирует второй контроллер, отключите физический геймпад, включите виртуальный в программе и снова подключите физический.</p></div></details>
 <details><summary>Добыча и подбор предметов</summary>
 <p>В разделе <b>Добыча → Подбор предметов</b> выберите <b>При удержании</b> и зажмите F рядом с видимой подписью. В режиме <b>Автоматически</b> программа сама двигает курсор и нажимает на подписи. Радиус каждого режима настраивается отдельно. Сундуки и обыск тел можно отключать независимо. Для подбора нужны мышь и клавиатура. Чтобы остановить подбор, выберите <b>Выключен</b>.</p></details>
 <details><summary>Карта, опыт и DPS</summary>
@@ -125,4 +136,15 @@ small{display:block;color:#bea995;margin:22px 0 12px}
 <p>Вернитесь в окно игры, закройте полноэкранные панели и проверьте переключатель раздела. Метки карты скрыты в городе и убежище. Для цен проверьте лигу, кнопку с монетами, поиск на trade2, исключения и таймер запросов. Иногда на рынке нет похожих предметов.</p></details>
 </section>
 </main>
+<script>
+function showGamepadSetup() {
+  const id = location.hash.slice(1)
+  if (id !== "gamepad-en" && id !== "gamepad-ru") return
+  const section = document.getElementById(id)
+  section.closest("details").open = true
+  section.scrollIntoView()
+}
+window.addEventListener("hashchange", showGamepadSetup)
+window.addEventListener("load", showGamepadSetup)
+</script>
 </html>
