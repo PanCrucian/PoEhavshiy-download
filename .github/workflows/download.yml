@@ -47,7 +47,7 @@ jobs:
           fi
           display=$(date -d "$built" +%d.%m.%Y)
           mkdir site
-          cp logo.png hero.webp ignore.png faq.html sitemap.xml site/
+          cp logo.png hero.webp ignore.png faq.html history.html sitemap.xml site/
           cp -R views site/views
           for page in index.html guide.html llms.txt; do
             sed -e "s/{{version}}/${tag#v}/g" -e "s/{{date}}/$built/g" -e "s/{{date_ru}}/$display/g" "$page" > "site/$page"
