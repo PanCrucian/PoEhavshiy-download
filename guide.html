@@ -6,11 +6,11 @@
 <link rel="icon" href="./logo.png?v=2" type="image/png">
 <title>Как настроить PoEhavshiy для Path of Exile 2</title>
 <link rel="canonical" href="https://pancrucian.github.io/PoEhavshiy-download/guide.html">
-<meta name="description" content="Как настроить PoEhavshiy в PoE 2, назначить кнопки мыши, найти The Ezomyte Megaliths, опознать добычу и прочитать ценники trade2.">
+<meta name="description" content="Как настроить PoEhavshiy в PoE 2, сравнить награды Rite, подготовить карты, оценить скрижали и установить обновление.">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://pancrucian.github.io/PoEhavshiy-download/guide.html">
 <meta property="og:title" content="Как настроить PoEhavshiy для Path of Exile 2">
-<meta property="og:description" content="Как настроить PoEhavshiy в PoE 2, назначить кнопки мыши, найти The Ezomyte Megaliths, опознать добычу и прочитать ценники trade2.">
+<meta property="og:description" content="Как настроить PoEhavshiy в PoE 2, сравнить награды Rite, подготовить карты, оценить скрижали и установить обновление.">
 <meta property="og:image" content="https://pancrucian.github.io/PoEhavshiy-download/logo.png">
 <meta name="twitter:card" content="summary">
 <script type="application/ld+json">
@@ -20,7 +20,7 @@
   "@type": "TechArticle",
   "version": "{{version}}",
   "dateModified": "{{date}}",
-  "about": ["Atlas Navigator", "Опознание при подборе", "Оценка экипировки на trade2", "The Ezomyte Megaliths", "Кнопки мыши"],
+  "about": ["Atlas Navigator", "Rite Planner", "Auto craft", "Tablet pricing", "Опознание при подборе", "Оценка экипировки на trade2", "The Ezomyte Megaliths", "Кнопки мыши"],
   "headline": "Как настроить PoEhavshiy для Path of Exile 2",
   "inLanguage": [
     "ru",
@@ -68,6 +68,9 @@ details,div[id],h2{scroll-margin-top:20px} details:target>summary{color:#ffdeaa}
 <li>Start Path of Exile 2 and enter an area. In <b>Settings</b>, check the league and language.</li>
 <li>In <b>Healing</b>, match the keys to your game and set a pause key. Turn on the sections you need.</li>
 </ol>
+<details id="updates-en"><summary>Update PoEhavshiy</summary>
+<p>If Settings has no Updates section, <a href="./">download the EXE</a>, close the app and replace the old file in the same folder. Otherwise choose <b>Settings → Updates → Check</b>. When an update is available, choose Update and then Restart in a safe area.</p>
+<p>Automatic checks use Windows notifications. You can also enable installation on exit. <a href="history.html">Release history (Russian)</a></p></details>
 <h2>Map &amp; Atlas</h2>
 <details id="atlas-en" open><summary>Find a route on the Atlas</summary>
 <p>In <b>Map &amp; Atlas</b>, turn on <b>Show overlay on atlas</b>. Open the endgame Atlas and click <b>Navigator</b> or the current target name. Choose a category, then use the arrows to switch destinations. Click the counter to return to automatic selection.</p>
@@ -80,7 +83,18 @@ details,div[id],h2{scroll-margin-top:20px} details:target>summary{color:#ffdeaa}
 <details><summary>Inspect rewards and refresh prices</summary>
 <p>Hover over a gold ring and hold <b>Alt</b> to reveal the controls. Click the circular arrows to update the listed rewards. The pin keeps the tooltip open so you can drag it by the title. Hold Alt again to close it. Change the key in <b>Map &amp; Atlas → Hold tooltip</b>.</p>
 <p>For anomalies, each price applies to a possible Lineage Support. The city tooltip shows the associated Citadel fragment. Burning battles show signet prices from the castles. The Taming and the cost of the three Berek rings appear separately.</p></details>
+<details id="rite-en"><summary>Compare rewards in Rite of the Nameless</summary>
+<p>Enable automatic planning in <b>Map &amp; Atlas → Rite Planner</b> and open the Rite map selection in the game. Choose Target item and enter its English name, or compare routes by Max value, Tribute, Balanced or Fastest. Fastest needs at least two recorded visits per map.</p>
+<p>Search Skip maps and Skip biomes to exclude destinations. Your existing picks stay on the route. Use the arrows to compare paths. Selecting a row pans to that map. Pick and confirm maps yourself in the game.</p>
+<p>The total estimates reward value before Tribute costs. The planner recalculates after each pick and stops if visible rewards disagree with the forecast. Hover over a chosen map on the regular Atlas to review its reward.</p></details>
+<details id="craft-en"><summary>Auto craft Waystones and Tablets</summary>
+<p>Choose rarities and modifier counts in <b>Inventory → Auto craft</b>. Normal, magic and rare items are enabled by default. Orb of Alchemy replaces existing magic modifiers. Exalted Orbs add modifiers up to your target, at most six on Waystones and four on Tablets.</p>
+<p><b>Vaal Orb corrupts Waystones.</b> Clear Vaal to skip corruption. Keep items and currency in your inventory. Your personal or guild stash can stay open.</p>
+<p>Hover over Auto craft to check the cost or see why the button is unavailable. Click once to preview the batch and again within eight seconds to start.</p></details>
 <h2 id="prices-en">Price checks</h2>
+<details id="tablets-en"><summary>Price Tablets and uniques</summary>
+<p>Under <b>Settings → Prices</b>, Adaptive compares key modifiers. A ~ marks an estimate from similar Tablets. Exact includes all modifiers and remaining uses. Economy uses cached and local offers for magic and rare Tablets. Optional background research uses up to 5% of the trade2 budget while the queue is idle.</p>
+<p>Unique searches use the name and recognized rolls. <b>SKIP</b> marks an item excluded from automatic trade2 searches. Manage the list in Settings.</p></details>
 <p>Open your inventory, stash, vendor or Ritual window. Click the gold coins to show or hide prices. Enable trade2 in the corresponding section to search for missing prices.</p>
 
 <details open><summary><img class="coin" src="ignore.png" alt="">Skip an item everywhere</summary>
@@ -92,7 +106,7 @@ details,div[id],h2{scroll-margin-top:20px} details:target>summary{color:#ffdeaa}
 <p>Magic gear matches the base and explicit modifiers. A single affix on uncorrupted gear also requires the same free prefix or suffix. For normal and magic gear above 20% quality, the search uses that quality as a minimum.</p>
 <p>Rare gear uses totals such as life and resistances. The search also checks base modifiers on rings, amulets, belts and bows. Where supported, elemental bows use DPS, attacks per second and critical chance. Otherwise the search uses the individual modifiers. Waystones use map properties. Tablets use the base and explicit modifiers, plus the name for unique tablets.</p>
 <p>Trade2 searches cover the last 7 days. For magic and rare gear, the tag shows the lower of two instant buyout prices from different sellers. <b>~</b> means the second price is over 10% higher. <b>*</b> marks a single seller. Hover for the listing age. This price is excluded from inventory, stash and loot totals.</p>
-<p><b>ID?</b> means the item needs identification. <b>M?</b> means the app could not match a modifier. Both skip automatic searches. A dash means the price is unavailable.</p>
+<p><b>ID?</b> means the item needs identification. <b>M?</b> means the app could not match a modifier. Unidentified magic and rare items skip automatic searches. A recognized unidentified unique can still receive a quote. A dash means the price is unavailable.</p>
 <p>Other items generally use the median of up to five offers. Currency exchange rates are calculated separately.</p></details>
 <details><summary>Update and clear the price cache</summary>
 <p>Open <b>Settings → Prices → Price cache</b>. Check the league, refresh poe.ninja or clear trade2 prices. Stash refresh keeps older values until new ones arrive. Clearing all leagues preserves Ange exchange rates, stash tab contents and request limits.</p>
@@ -110,6 +124,7 @@ details,div[id],h2{scroll-margin-top:20px} details:target>summary{color:#ffdeaa}
 <p>If the game ignores the second controller, disconnect your physical gamepad, enable the virtual controller first, then reconnect your gamepad.</p></div></details>
 <details id="mouse-en"><summary>Bind a mouse button</summary><p>Click the current binding, then press the left, right, middle or side button (M4 or M5) in the app. Esc cancels. Match the game bindings for flasks, skills and inventory.</p></details>
 <details id="loot-en"><summary>Loot and item pickup</summary>
+<p>Pickup pauses during Cyclone and other active skills. In Hold mode, keep the pickup key down when you release the skill.</p>
 <p>In <b>Loot → Item pickup</b>, start with <b>Hold key</b> and hold F near a visible label. <b>Automatic</b> moves the cursor and clicks for you. Each mode has a separate radius. Chests and searchable bodies have separate switches. Use mouse and keyboard mode. Choose <b>Off</b> to stop.</p>
 <p>In <b>Loot → Identify on pickup</b>, select magic items, rare items or both. Put Scrolls of Wisdom in your inventory and match the inventory key to the game (default <b>I</b>).</p>
 <p>On a map, release the pickup key and stop moving your character and mouse for 0.3 seconds. The app opens the inventory once for the queue and uses one scroll per eligible item. Player input can interrupt the queue. It skips uniques and items you already had. Opening the inventory yourself or changing areas clears the queue.</p></details>
@@ -132,6 +147,9 @@ details,div[id],h2{scroll-margin-top:20px} details:target>summary{color:#ffdeaa}
 <li>Запустите Path of Exile 2 и войдите в локацию. В <b>Настройках</b> проверьте лигу и язык.</li>
 <li>В разделе <b>Лечение</b> сверьте клавиши с раскладкой игры и назначьте паузу. Включите нужные разделы.</li>
 </ol>
+<details id="updates-ru"><summary>Обновить программу</summary>
+<p>Если в настройках нет блока "Обновления", <a href="./">скачайте EXE</a>, закройте старую версию и замените файл в той же папке. В версиях с проверкой обновлений выберите <b>Настройки → Обновления → Проверить</b>. Если найдена новая версия, нажмите "Обновить", затем "Перезапустить" в безопасной локации.</p>
+<p>Автопроверка сообщает о выпуске через уведомления Windows. Установку при выходе можно включить отдельно. <a href="history.html">Что нового?</a></p></details>
 <h2>Map &amp; Atlas</h2>
 <details id="atlas-ru" open><summary>Построить маршрут по атласу</summary>
 <p>В разделе <b>Map &amp; Atlas</b> включите <b>Показывать оверлей на атласе</b>. Откройте атлас в игре и нажмите <b>Навигатор</b> или название текущей цели. Выберите категорию. Стрелками можно сменить точку, а нажатием на счётчик вернуть автовыбор.</p>
@@ -144,7 +162,18 @@ details,div[id],h2{scroll-margin-top:20px} details:target>summary{color:#ffdeaa}
 <details><summary>Узнать цену награды и закрепить подсказку</summary>
 <p>Наведите курсор на золотое кольцо и удерживайте <b>Alt</b>. Нажмите круговые стрелки, чтобы обновить цены наград. Булавка закрепляет подсказку. Перетащите её за заголовок. Чтобы закрыть, снова зажмите Alt и нажмите крестик. Клавиша меняется в <b>Map &amp; Atlas → Удерживать подсказку</b>.</p>
 <p>У аномалий цены указаны отдельно для каждого возможного камня Lineage Support. В городе показана цена фрагмента связанной цитадели. У горящих битв указаны цены печатей из замков. Для The Taming отдельно показана стоимость трёх колец Berek.</p></details>
+<details id="rite-ru"><summary>Выбрать награды в Rite of the Nameless</summary>
+<p>В <b>Map &amp; Atlas → Rite Planner</b> отметьте "Автовключение" и откройте выбор карт Rite в игре. Для поиска конкретного предмета выберите "Награда" и введите английское название. Для сравнения общей цены выберите "Стоимость". Ещё доступны "Дань", "Баланс" и "По времени". Для оценки времени нужны хотя бы два замера на каждой карте маршрута.</p>
+<p>В списках исключений найдите карты и биомы и отметьте их. Уже выбранные карты остаются в пути. Стрелками сравните варианты. Нажатие на строку перемещает атлас к карте. Выбор карт и подтверждение маршрута остаются за вами.</p>
+<p>Сумма отражает оценку наград до затрат дани. После каждого выбора прогноз пересчитывается. Если прогноз расходится с видимыми наградами, планировщик останавливает расчёт. В обычном атласе можно навести курсор на выбранную карту и проверить награду.</p></details>
+<details id="craft-ru"><summary>Автонамазка путевых камней и скрижалей</summary>
+<p>В разделе <b>Инвентарь → Автонамазка</b> выберите редкости и число модов. По умолчанию включены все редкости от обычной до редкой. Orb of Alchemy заменяет моды синих предметов. Exalted Orb добавляет моды до выбранного предела, максимум шесть для камня и четыре для скрижали.</p>
+<p><b>Vaal Orb оскверняет путевые камни.</b> Снимите галочку Vaal, если хотите оставить их без осквернения. Положите предметы и валюту в инвентарь. Личный или гильдейский тайник можно оставить открытым.</p>
+<p>Наведите курсор на кнопку автонамазки, проверьте расход валюты. Первое нажатие готовит партию, повторное в течение восьми секунд запускает крафт. Если кнопка недоступна, в подсказке указана причина.</p></details>
 <h2 id="prices-ru">Оценка предметов</h2>
+<details id="tablets-ru"><summary>Оценить скрижали и уникальные предметы</summary>
+<p>Выберите режим в разделе <b>Настройки → Цены → Цены скрижалей</b>. "Адаптивный" сравнивает ключевые моды, знак ~ отмечает оценку по аналогам. "Точный" учитывает все моды и остаток применений. "Экономный" для синих и редких скрижалей использует кэш и местные данные. Фоновое изучение рынка занимает до 5% лимита trade2 при свободной очереди.</p>
+<p>Для уникальных вещей поиск учитывает название и распознанные значения модов. <b>ИСКЛ</b> означает, что предмет исключён из автопоиска trade2. Список исключений доступен в настройках.</p></details>
 <p>Откройте инвентарь, тайник, магазин NPC или окно ритуала. Нажмите на золотые монеты, чтобы показать или скрыть цены. Для поиска недостающих цен включите trade2 в нужном разделе.</p>
 
 <details open><summary><img class="coin" src="ignore.png" alt="">Исключить предмет из поиска</summary>
@@ -156,7 +185,7 @@ details,div[id],h2{scroll-margin-top:20px} details:target>summary{color:#ffdeaa}
 <p>Для синей экипировки поиск учитывает базу и явные моды. У неосквернённой вещи с одним модом важен и свободный префикс или суффикс. Если качество обычной или волшебной вещи выше 20%, программа ищет вещи с таким же качеством или выше.</p>
 <p>Для редкой экипировки программа сравнивает суммарные характеристики, например здоровье и сопротивления. У колец, амулетов, поясов и луков учитываются свойства базы. Для части луков со стихийным уроном поиск сравнивает DPS, скорость атаки и шанс критического удара. В остальных случаях используются отдельные моды. У путевых камней сравниваются параметры карты. У скрижалей учитываются тип и явные моды. У уникальных скрижалей проверяется и название.</p>
 <p>Поиск на trade2 охватывает последние 7 дней. Для синей и редкой экипировки на ценнике видна меньшая из двух цен мгновенного выкупа у разных продавцов. При разнице более 10% перед ценой стоит <b>~</b>. Знак <b>*</b> означает, что продавец один. Наведите курсор на ценник, чтобы узнать возраст объявления. Эта цена не входит в суммы инвентаря, тайника и добычи.</p>
-<p><b>ID?</b> означает, что вещь ещё не опознана. <b>М?</b> означает, что программа не распознала мод. В обоих случаях автоматический поиск пропускается. Прочерк означает, что цены нет. Для остальных предметов обычно берётся медиана до пяти предложений. У валютной биржи отдельный расчёт.</p>
+<p><b>ID?</b> означает, что вещь ещё не опознана. <b>М?</b> означает, что программа не распознала мод. Неопознанные синие и редкие предметы пропускаются. Если удалось определить название неопознанной уникальной вещи, для неё возможна оценка. Прочерк означает, что цены нет. Для остальных предметов обычно берётся медиана до пяти предложений. У валютной биржи отдельный расчёт.</p>
 </details>
 <details><summary>Обновить или очистить кэш цен</summary>
 <p>Откройте <b>Настройки → Цены → Кэш цен</b>. Проверьте лигу, обновите poe.ninja или очистите цены trade2. При обновлении тайника прежние цены видны до получения новых. Общая очистка сохраняет курсы Ange, содержимое вкладок и историю лимитов.</p>
@@ -174,6 +203,7 @@ details,div[id],h2{scroll-margin-top:20px} details:target>summary{color:#ffdeaa}
 <p>Если игра игнорирует второй контроллер, отключите физический геймпад, включите виртуальный в программе и снова подключите физический.</p></div></details>
 <details id="mouse-ru"><summary>Как назначить кнопку мыши</summary><p>Щёлкните по текущему назначению и нажмите нужную кнопку мыши в окне программы. Доступны ЛКМ, ПКМ, нажатие колеса и боковые M4 и M5. Esc отменяет выбор. Для фласок, навыка и инвентаря сверьте назначения с игрой.</p></details>
 <details id="loot-ru"><summary>Добыча и подбор предметов</summary>
+<p>Во время Cyclone и других активных навыков подбор приостанавливается. В режиме удержания продолжайте держать клавишу подбора, когда отпускаете навык.</p>
 <p>В разделе <b>Добыча → Подбор предметов</b> выберите <b>При удержании</b> и зажмите F рядом с видимой подписью. В режиме <b>Автоматически</b> программа сама двигает курсор и нажимает на подписи. Радиус каждого режима настраивается отдельно. Сундуки и обыск тел можно отключать независимо. Для подбора нужны мышь и клавиатура. Чтобы остановить подбор, выберите <b>Выключен</b>.</p>
 <p>Включите <b>Добыча → Опознание при подборе</b>. Отметьте волшебные вещи, редкие или обе группы. Положите свитки мудрости в инвентарь. Проверьте, что клавиша инвентаря совпадает с игровой. По умолчанию это <b>I</b>.</p>
 <p>На карте остановитесь, отпустите клавиши и оставьте мышь неподвижной на 0,3 секунды. Программа откроет инвентарь один раз для всей очереди, потратит по свитку на каждую новую вещь выбранной редкости и закроет его. Движение мыши может прервать опознание. Уникальные вещи и предметы, которые уже были в сумке, программа пропустит. Если вы сами откроете инвентарь или смените локацию, очередь очистится.</p></details>
