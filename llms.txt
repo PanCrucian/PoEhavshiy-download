@@ -14,6 +14,9 @@
 
 ## Настройки
 
+- [Пополнение валюты по Alt](https://pancrucian.github.io/PoEhavshiy-download/guide.html#refill-ru) - целевые стопки в ячейках инвентаря из открытой вкладки личного тайника.
+- [Обмены на атласе](https://pancrucian.github.io/PoEhavshiy-download/guide.html#atlas-ru) - Hushed Sanctuary для Makoto, Ruins of Kingsmarch для Loreweave, Sinkhole для Hinekora's Will.
+- [Смузер (+FPS)](https://pancrucian.github.io/PoEhavshiy-download/guide.html#redux-ru) - ссылка на отдельную программу PoeRedux для настройки графики.
 - [Rite Planner](https://pancrucian.github.io/PoEhavshiy-download/guide.html#rite-ru) - прогноз наград Rite of the Nameless, оценка маршрутов, исключение карт и биомов.
 - [Автонамазка](https://pancrucian.github.io/PoEhavshiy-download/guide.html#craft-ru) - подготовка Waystone и Tablet в инвентаре. Расход валюты виден до подтверждения.
 - [Скрижали](https://pancrucian.github.io/PoEhavshiy-download/guide.html#tablets-ru) - адаптивная, точная и экономная оценка.
@@ -22,6 +25,6 @@
 - [Цены](https://pancrucian.github.io/PoEhavshiy-download/guide.html#prices-ru) - poe.ninja, trade2, курсы Ange, исключения и кэш цен. Поиск за 7 дней. Цена единственного продавца отмечена звёздочкой и не входит в итоги.
 - [Лечение](https://pancrucian.github.io/PoEhavshiy-download/guide.html#healing-ru) - пороги в процентах и единицах, автонажатия фласок и навыка.
 - [Геймпад](https://pancrucian.github.io/PoEhavshiy-download/guide.html#gamepad-ru) - XInput и драйвер ViGEmBus.
-- [Добыча](https://pancrucian.github.io/PoEhavshiy-download/guide.html#loot-ru) - подбор с паузой на время навыков и опознание нескольких вещей за одно открытие инвентаря.
+- [Добыча](https://pancrucian.github.io/PoEhavshiy-download/guide.html#loot-ru) - подбор с учётом размера предметов, неполных стопок и пауз на время навыков и опознание нескольких вещей за одно открытие инвентаря.
 - [Кнопки мыши](https://pancrucian.github.io/PoEhavshiy-download/guide.html#mouse-ru) - ЛКМ, ПКМ, СКМ, M4 и M5.
 - [DPS и опыт](https://pancrucian.github.io/PoEhavshiy-download/guide.html#dps-ru) - расчётный DPS навыка и оценка урона по потерям здоровья и энергощита врагов.

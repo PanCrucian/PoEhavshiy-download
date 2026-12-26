@@ -6,11 +6,11 @@
 <link rel="icon" href="./logo.png?v=2" type="image/png">
 <title>Как настроить PoEhavshiy для Path of Exile 2</title>
 <link rel="canonical" href="https://pancrucian.github.io/PoEhavshiy-download/guide.html">
-<meta name="description" content="Как настроить PoEhavshiy в PoE 2, сравнить награды Rite, подготовить карты, оценить скрижали и установить обновление.">
+<meta name="description" content="Как настроить PoEhavshiy в PoE 2, пополнить валюту по Alt, найти места обмена на атласе и включить подбор добычи.">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://pancrucian.github.io/PoEhavshiy-download/guide.html">
 <meta property="og:title" content="Как настроить PoEhavshiy для Path of Exile 2">
-<meta property="og:description" content="Как настроить PoEhavshiy в PoE 2, сравнить награды Rite, подготовить карты, оценить скрижали и установить обновление.">
+<meta property="og:description" content="Как настроить PoEhavshiy в PoE 2, пополнить валюту по Alt, найти места обмена на атласе и включить подбор добычи.">
 <meta property="og:image" content="https://pancrucian.github.io/PoEhavshiy-download/logo.png">
 <meta name="twitter:card" content="summary">
 <script type="application/ld+json">
@@ -20,7 +20,7 @@
   "@type": "TechArticle",
   "version": "{{version}}",
   "dateModified": "{{date}}",
-  "about": ["Atlas Navigator", "Rite Planner", "Auto craft", "Tablet pricing", "Опознание при подборе", "Оценка экипировки на trade2", "The Ezomyte Megaliths", "Кнопки мыши"],
+  "about": ["Atlas Navigator", "Alt Refill", "PoeRedux", "Runed Monolith", "Rite Planner", "Auto craft", "Tablet pricing", "Опознание при подборе", "Оценка экипировки на trade2", "The Ezomyte Megaliths", "Кнопки мыши"],
   "headline": "Как настроить PoEhavshiy для Path of Exile 2",
   "inLanguage": [
     "ru",
@@ -73,6 +73,7 @@ details,div[id],h2{scroll-margin-top:20px} details:target>summary{color:#ffdeaa}
 <p>Automatic checks use Windows notifications. You can also enable installation on exit. <a href="history.html">Release history (Russian)</a></p></details>
 <h2>Map &amp; Atlas</h2>
 <details id="atlas-en" open><summary>Find a route on the Atlas</summary>
+<p>Scroll the target list below Rite Planner. For unique exchanges, choose Hushed Sanctuary for Makoto, Ruins of Kingsmarch for Loreweave or Sinkhole for Hinekora's Will. The item names refer to exchanges, not guaranteed drops.</p>
 <p>In <b>Map &amp; Atlas</b>, turn on <b>Show overlay on atlas</b>. Open the endgame Atlas and click <b>Navigator</b> or the current target name. Choose a category, then use the arrows to switch destinations. Click the counter to return to automatic selection.</p>
 <p>The blue ring marks the first available map, small silver rings mark intermediate maps and gold marks the destination. The count includes the destination. Routes use connections between loaded nodes. Special entry requirements still apply.</p>
 <p><b>All targets</b> shows the routes together without moving the map. The eye hides the route and keeps the selected destination. Disable <b>Pan Atlas with mouse</b> to move the map yourself. Mouse input or Esc interrupts an automatic pan.</p></details>
@@ -84,9 +85,14 @@ details,div[id],h2{scroll-margin-top:20px} details:target>summary{color:#ffdeaa}
 <p>Hover over a gold ring and hold <b>Alt</b> to reveal the controls. Click the circular arrows to update the listed rewards. The pin keeps the tooltip open so you can drag it by the title. Hold Alt again to close it. Change the key in <b>Map &amp; Atlas → Hold tooltip</b>.</p>
 <p>For anomalies, each price applies to a possible Lineage Support. The city tooltip shows the associated Citadel fragment. Burning battles show signet prices from the castles. The Taming and the cost of the three Berek rings appear separately.</p></details>
 <details id="rite-en"><summary>Compare rewards in Rite of the Nameless</summary>
-<p>Enable automatic planning in <b>Map &amp; Atlas → Rite Planner</b> and open the Rite map selection in the game. Choose Target item and enter its English name, or compare routes by Max value, Tribute, Balanced or Fastest. Fastest needs at least two recorded visits per map.</p>
+<p>Select <b>Auto enable</b> in <b>Map &amp; Atlas → Rite Planner</b> and open the Rite map selection in the game. Choose Target item and enter its English name, or compare routes by Max value, Tribute or Balanced.</p>
 <p>Search Skip maps and Skip biomes to exclude destinations. Your existing picks stay on the route. Use the arrows to compare paths. Selecting a row pans to that map. Pick and confirm maps yourself in the game.</p>
 <p>The total estimates reward value before Tribute costs. The planner recalculates after each pick and stops if visible rewards disagree with the forecast. Hover over a chosen map on the regular Atlas to review its reward.</p></details>
+<details id="refill-en"><summary>Refill currency from your stash with Alt</summary>
+<p>In <b>Inventory → Alt · Refill</b>, choose a cell, currency and target amount. Select <b>Use locked slots</b> to import protected cells or <b>From bag</b> to copy one cell.</p>
+<p>Open your personal stash tab containing the currency. Hold Alt and click the stash button in your inventory. The app takes only the missing amount from the open tab. If the currency is missing, the cell stays unchanged. Press Esc to stop.</p></details>
+<details id="redux-en"><summary>Smoother (+FPS) for PoE and PoE 2</summary>
+<p>The first section links to <a href="https://github.com/Gineticus/PoeRedux/releases">PoeRedux releases</a>. This separate app edits game files to reduce visual effects and backs up the originals. FPS gains depend on your settings and hardware.</p></details>
 <details id="craft-en"><summary>Auto craft Waystones and Tablets</summary>
 <p>Choose rarities and modifier counts in <b>Inventory → Auto craft</b>. Normal, magic and rare items are enabled by default. Orb of Alchemy replaces existing magic modifiers. Exalted Orbs add modifiers up to your target, at most six on Waystones and four on Tablets.</p>
 <p><b>Vaal Orb corrupts Waystones.</b> Clear Vaal to skip corruption. Keep items and currency in your inventory. Your personal or guild stash can stay open.</p>
@@ -124,6 +130,7 @@ details,div[id],h2{scroll-margin-top:20px} details:target>summary{color:#ffdeaa}
 <p>If the game ignores the second controller, disconnect your physical gamepad, enable the virtual controller first, then reconnect your gamepad.</p></div></details>
 <details id="mouse-en"><summary>Bind a mouse button</summary><p>Click the current binding, then press the left, right, middle or side button (M4 or M5) in the app. Esc cancels. Match the game bindings for flasks, skills and inventory.</p></details>
 <details id="loot-en"><summary>Loot and item pickup</summary>
+<p>Pickup skips items that need more contiguous space than you have. Currency can still fit in a matching stack. Runed Monoliths are enabled by default. Identification waits until pickup finishes.</p>
 <p>Pickup pauses during Cyclone and other active skills. In Hold mode, keep the pickup key down when you release the skill.</p>
 <p>In <b>Loot → Item pickup</b>, start with <b>Hold key</b> and hold F near a visible label. <b>Automatic</b> moves the cursor and clicks for you. Each mode has a separate radius. Chests and searchable bodies have separate switches. Use mouse and keyboard mode. Choose <b>Off</b> to stop.</p>
 <p>In <b>Loot → Identify on pickup</b>, select magic items, rare items or both. Put Scrolls of Wisdom in your inventory and match the inventory key to the game (default <b>I</b>).</p>
@@ -152,6 +159,7 @@ details,div[id],h2{scroll-margin-top:20px} details:target>summary{color:#ffdeaa}
 <p>Автопроверка сообщает о выпуске через уведомления Windows. Установку при выходе можно включить отдельно. <a href="history.html">Что нового?</a></p></details>
 <h2>Map &amp; Atlas</h2>
 <details id="atlas-ru" open><summary>Построить маршрут по атласу</summary>
+<p>Колесо мыши прокручивает список под Rite Planner. Для обмена предметов выберите Hushed Sanctuary для Makoto, Ruins of Kingsmarch для Loreweave или Sinkhole для Hinekora's Will. Название рядом с картой обозначает результат обмена.</p>
 <p>В разделе <b>Map &amp; Atlas</b> включите <b>Показывать оверлей на атласе</b>. Откройте атлас в игре и нажмите <b>Навигатор</b> или название текущей цели. Выберите категорию. Стрелками можно сменить точку, а нажатием на счётчик вернуть автовыбор.</p>
 <p>Синее кольцо отмечает первую доступную карту, серебряные кольца обозначают промежуточные карты, золотое кольцо отмечает цель. Счётчик включает саму цель. Программа строит путь по связям загруженных карт. У отдельных карт есть дополнительные условия входа.</p>
 <p>Режим <b>Все цели</b> показывает маршруты вместе и оставляет камеру на месте. Глаз скрывает маршрут и сохраняет выбор. Для ручного перемещения отключите <b>Сдвиг атласа мышью</b>. Движение мыши или Esc прерывает автоматический переход.</p></details>
@@ -163,9 +171,14 @@ details,div[id],h2{scroll-margin-top:20px} details:target>summary{color:#ffdeaa}
 <p>Наведите курсор на золотое кольцо и удерживайте <b>Alt</b>. Нажмите круговые стрелки, чтобы обновить цены наград. Булавка закрепляет подсказку. Перетащите её за заголовок. Чтобы закрыть, снова зажмите Alt и нажмите крестик. Клавиша меняется в <b>Map &amp; Atlas → Удерживать подсказку</b>.</p>
 <p>У аномалий цены указаны отдельно для каждого возможного камня Lineage Support. В городе показана цена фрагмента связанной цитадели. У горящих битв указаны цены печатей из замков. Для The Taming отдельно показана стоимость трёх колец Berek.</p></details>
 <details id="rite-ru"><summary>Выбрать награды в Rite of the Nameless</summary>
-<p>В <b>Map &amp; Atlas → Rite Planner</b> отметьте "Автовключение" и откройте выбор карт Rite в игре. Для поиска конкретного предмета выберите "Награда" и введите английское название. Для сравнения общей цены выберите "Стоимость". Ещё доступны "Дань", "Баланс" и "По времени". Для оценки времени нужны хотя бы два замера на каждой карте маршрута.</p>
+<p>В <b>Map &amp; Atlas → Rite Planner</b> отметьте "Автовключение" и откройте выбор карт Rite в игре. Для поиска конкретного предмета выберите "Награда" и введите английское название. Для сравнения общей цены выберите "Стоимость". Ещё доступны "Дань" и "Баланс".</p>
 <p>В списках исключений найдите карты и биомы и отметьте их. Уже выбранные карты остаются в пути. Стрелками сравните варианты. Нажатие на строку перемещает атлас к карте. Выбор карт и подтверждение маршрута остаются за вами.</p>
 <p>Сумма отражает оценку наград до затрат дани. После каждого выбора прогноз пересчитывается. Если прогноз расходится с видимыми наградами, планировщик останавливает расчёт. В обычном атласе можно навести курсор на выбранную карту и проверить награду.</p></details>
+<details id="refill-ru"><summary>Пополнить валюту из тайника по Alt</summary>
+<p>В разделе <b>Инвентарь → Alt · Пополнение</b> выберите ячейку, валюту и нужное количество. Чтобы перенести раскладку из игры, нажмите "Из защищённых" для всех защищённых ячеек или "Из игры" для одной.</p>
+<p>Откройте вкладку с валютой в личном тайнике. Удерживая Alt, нажмите на сундук в инвентаре. Программа доберёт недостающее количество из открытой вкладки. Если валюты нет, ячейка останется как была. Для остановки нажмите Esc.</p></details>
+<details id="redux-ru"><summary>Смузер (+FPS) для PoE и PoE 2</summary>
+<p>В первом разделе откройте <a href="https://github.com/Gineticus/PoeRedux/releases">релизы PoeRedux</a>. Это отдельная программа. Она меняет файлы игры, позволяет убрать эффекты и сохраняет оригиналы для восстановления. Прирост FPS зависит от настроек и компьютера.</p></details>
 <details id="craft-ru"><summary>Автонамазка путевых камней и скрижалей</summary>
 <p>В разделе <b>Инвентарь → Автонамазка</b> выберите редкости и число модов. По умолчанию включены все редкости от обычной до редкой. Orb of Alchemy заменяет моды синих предметов. Exalted Orb добавляет моды до выбранного предела, максимум шесть для камня и четыре для скрижали.</p>
 <p><b>Vaal Orb оскверняет путевые камни.</b> Снимите галочку Vaal, если хотите оставить их без осквернения. Положите предметы и валюту в инвентарь. Личный или гильдейский тайник можно оставить открытым.</p>
@@ -203,6 +216,7 @@ details,div[id],h2{scroll-margin-top:20px} details:target>summary{color:#ffdeaa}
 <p>Если игра игнорирует второй контроллер, отключите физический геймпад, включите виртуальный в программе и снова подключите физический.</p></div></details>
 <details id="mouse-ru"><summary>Как назначить кнопку мыши</summary><p>Щёлкните по текущему назначению и нажмите нужную кнопку мыши в окне программы. Доступны ЛКМ, ПКМ, нажатие колеса и боковые M4 и M5. Esc отменяет выбор. Для фласок, навыка и инвентаря сверьте назначения с игрой.</p></details>
 <details id="loot-ru"><summary>Добыча и подбор предметов</summary>
+<p>Подбор пропускает вещи, для которых нет места нужной формы. Валюта помещается в неполную стопку того же типа. Рунные монолиты включены по умолчанию. Опознание ждёт окончания подбора.</p>
 <p>Во время Cyclone и других активных навыков подбор приостанавливается. В режиме удержания продолжайте держать клавишу подбора, когда отпускаете навык.</p>
 <p>В разделе <b>Добыча → Подбор предметов</b> выберите <b>При удержании</b> и зажмите F рядом с видимой подписью. В режиме <b>Автоматически</b> программа сама двигает курсор и нажимает на подписи. Радиус каждого режима настраивается отдельно. Сундуки и обыск тел можно отключать независимо. Для подбора нужны мышь и клавиатура. Чтобы остановить подбор, выберите <b>Выключен</b>.</p>
 <p>Включите <b>Добыча → Опознание при подборе</b>. Отметьте волшебные вещи, редкие или обе группы. Положите свитки мудрости в инвентарь. Проверьте, что клавиша инвентаря совпадает с игровой. По умолчанию это <b>I</b>.</p>
