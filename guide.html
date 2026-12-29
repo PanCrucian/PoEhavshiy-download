@@ -6,11 +6,11 @@
 <link rel="icon" href="./logo.png?v=2" type="image/png">
 <title>Как настроить PoEhavshiy для Path of Exile 2</title>
 <link rel="canonical" href="https://pancrucian.github.io/PoEhavshiy-download/guide.html">
-<meta name="description" content="Как настроить PoEhavshiy для PoE 2, выбрать остров, расставить взрывчатку, оценить награды и настроить автоподбор.">
+<meta name="description" content="Как настроить PoEhavshiy для PoE 2, выбрать остров, расставить взрывчатку, оценить награды, настроить фласки, автоподбор и опознание добычи.">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://pancrucian.github.io/PoEhavshiy-download/guide.html">
 <meta property="og:title" content="Как настроить PoEhavshiy для Path of Exile 2">
-<meta property="og:description" content="Как настроить PoEhavshiy для PoE 2, выбрать остров, расставить взрывчатку, оценить награды и настроить автоподбор.">
+<meta property="og:description" content="Как настроить PoEhavshiy для PoE 2, выбрать остров, расставить взрывчатку, оценить награды, настроить фласки, автоподбор и опознание добычи.">
 <meta property="og:image" content="https://pancrucian.github.io/PoEhavshiy-download/logo.png">
 <meta name="twitter:card" content="summary">
 <script type="application/ld+json">
@@ -130,6 +130,7 @@ details,div[id],h2{scroll-margin-top:20px} details:target>summary{color:#ffdeaa}
 <p>Set the resource, comparison, threshold and unit for each flask and skill. The default is <b>≤</b>. Type a percentage or use the slider. Choose <b>Units</b> for an exact amount. Enter or leaving the field saves the value.</p>
 <p>Life ≤ 2000 triggers at 2,000 HP or less. Equality requires an exact match. The &lt; and ≤ rules stop at full capacity. The &gt; and ≥ rules can stay active at full capacity.</p>
 <p>Use <b>When fully charged</b> for Cradle of Blood. For Karui Artefacts choose <b>No Guard</b> on the mana flask. It works with zero mana if Guard is down and an enemy is nearby.</p>
+<p>Healing learns how long each flask takes to respond. With a keyboard life rule set to ≤ or &lt;, a sharp drop to 35% life or less can trigger one retry if the first use is still unconfirmed. A retry can cost extra charges. Your threshold still applies.</p>
 <div id="gamepad-en"><p><b>Gamepad setup</b></p>
 <p>Automatic button presses require one XInput gamepad and the ViGEmBus virtual controller driver. The developer has archived the project.</p>
 <ol><li>Close PoEhavshiy. Open the official <a href="https://github.com/nefarius/ViGEmBus/releases/tag/v1.22.0">ViGEmBus 1.22.0 ↗</a> release and download <code>ViGEmBus_1.22.0_x64_x86_arm64.exe</code> under <b>Assets</b>.</li>
@@ -139,10 +140,10 @@ details,div[id],h2{scroll-margin-top:20px} details:target>summary{color:#ffdeaa}
 <details id="mouse-en"><summary>Bind a mouse button</summary><p>Click the current binding, then press the left, right, middle or side button (M4 or M5) in the app. Esc cancels. Match the game bindings for flasks, skills and inventory.</p></details>
 <details id="loot-en"><summary>Loot and item pickup</summary>
 <p>Pickup skips items that need more contiguous space than you have. Currency can still fit in a matching stack. New profiles start with Automatic pickup at radius 35. Doors and Runed Monoliths are enabled by default. Identification waits until pickup finishes.</p>
-<p>Pickup pauses during Cyclone and other active skills. In Hold mode, keep the pickup key down when you release the skill.</p>
+<p>Pickup and identification stop in the pause menu and wait 250 ms after it closes. Pickup pauses during Cyclone and other active skills. In Hold mode, keep the pickup key down when you release the skill.</p>
 <p>In <b>Loot → Item pickup</b>, start with <b>Hold key</b> and hold F near a visible label. <b>Automatic</b> moves the cursor and clicks for you. Each mode has a separate radius. Chests and searchable bodies have separate switches. Use mouse and keyboard mode. Choose <b>Off</b> to stop.</p>
 <p>In <b>Loot → Identify on pickup</b>, select magic items, rare items or both. Put Scrolls of Wisdom in your inventory and match the inventory key to the game (default <b>I</b>).</p>
-<p>On a map, release the pickup key and stop moving your character and mouse for 0.3 seconds. The app opens the inventory once for the queue and uses one scroll per eligible item. Player input can interrupt the queue. It skips uniques and items you already had. Opening the inventory yourself or changing areas clears the queue.</p></details>
+<p>Release the pickup key and keep your character and mouse still for at least 150 ms. The app uses one Scroll of Wisdom per eligible new item. It skips uniques and items you already had. If you interrupt a batch, it checks the last item and scroll count before continuing. Leave queued items in their original slots. Changing areas clears the queue.</p></details>
 <details id="dps-en"><summary>Map, experience and DPS</summary>
 <p>Choose marker groups in <b>Map &amp; Atlas</b>. Drag the experience, loot and DPS cards with the key set in Settings. <b>DPS meter</b> estimates enemy life and shield lost, including allied damage and excluding overkill. The gold line shows the selected skill with current buffs.</p></details>
 <details><summary>Inventory and stash</summary>
@@ -224,6 +225,7 @@ details,div[id],h2{scroll-margin-top:20px} details:target>summary{color:#ffdeaa}
 <p>Для каждой фласки и навыка выберите ресурс, знак сравнения, порог и единицы. По умолчанию стоит <b>≤</b>. Процент можно ввести или выбрать ползунком. Чтобы задать точное число, выберите <b>Ед.</b> Нажмите Enter или перейдите в другое поле.</p>
 <p>Правило "Здоровье ≤ 2000" сработает при 2 000 HP и ниже. Для знака = нужно точное совпадение. Правила &lt; и ≤ не тратят заряды при полном запасе. Условия &gt; и ≥ могут оставаться активными и при полном запасе.</p>
 <p>Для Cradle of Blood выберите <b>При полном заряде</b>. Для Karui Artefacts у банки маны выберите <b>Нет Guard</b>. Она сработает и при нулевой мане, если рядом есть враги и Guard отсутствует.</p>
+<p>Программа учитывает время отклика каждой фласки. Если для здоровья выбрано ≤ или &lt; и жизнь резко упала до 35% или ниже, программа может один раз повторить неподтверждённое нажатие первой фласки. Повтор работает в режиме мыши и клавиатуры только при выполнении вашего условия и может потратить дополнительные заряды.</p>
 <div id="gamepad-ru"><p><b>Настройка геймпада</b></p>
 <p>Для автонажатий нужны один геймпад с поддержкой XInput и драйвер виртуального контроллера ViGEmBus. Разработчик перенёс проект в архив.</p>
 <ol><li>Закройте PoEhavshiy. На странице разработчика <a href="https://github.com/nefarius/ViGEmBus/releases/tag/v1.22.0">ViGEmBus 1.22.0 ↗</a> в разделе <b>Assets</b> скачайте <code>ViGEmBus_1.22.0_x64_x86_arm64.exe</code>.</li>
@@ -233,10 +235,10 @@ details,div[id],h2{scroll-margin-top:20px} details:target>summary{color:#ffdeaa}
 <details id="mouse-ru"><summary>Как назначить кнопку мыши</summary><p>Щёлкните по текущему назначению и нажмите нужную кнопку мыши в окне программы. Доступны ЛКМ, ПКМ, нажатие колеса и боковые M4 и M5. Esc отменяет выбор. Для фласок, навыка и инвентаря сверьте назначения с игрой.</p></details>
 <details id="loot-ru"><summary>Добыча и подбор предметов</summary>
 <p>Подбор пропускает вещи, для которых нет места нужной формы. Валюта помещается в неполную стопку того же типа. В новом профиле включены автоподбор с радиусом 35, открытие дверей и активация рунных монолитов. Опознание ждёт окончания подбора.</p>
-<p>Во время Cyclone и других активных навыков подбор приостанавливается. В режиме удержания продолжайте держать клавишу подбора, когда отпускаете навык.</p>
+<p>В меню паузы подбор и опознание останавливаются. После закрытия меню программа ждёт 250 мс. Во время Cyclone и других активных навыков подбор приостанавливается. В режиме удержания продолжайте держать клавишу подбора, когда отпускаете навык.</p>
 <p>В разделе <b>Добыча → Подбор предметов</b> выберите <b>При удержании</b> и зажмите F рядом с видимой подписью. В режиме <b>Автоматически</b> программа сама двигает курсор и нажимает на подписи. Радиус каждого режима настраивается отдельно. Сундуки и обыск тел можно отключать независимо. Для подбора нужны мышь и клавиатура. Чтобы остановить подбор, выберите <b>Выключен</b>.</p>
 <p>Включите <b>Добыча → Опознание при подборе</b>. Отметьте волшебные вещи, редкие или обе группы. Положите свитки мудрости в инвентарь. Проверьте, что клавиша инвентаря совпадает с игровой. По умолчанию это <b>I</b>.</p>
-<p>На карте остановитесь, отпустите клавиши и оставьте мышь неподвижной на 0,3 секунды. Программа откроет инвентарь один раз для всей очереди, потратит по свитку на каждую новую вещь выбранной редкости и закроет его. Движение мыши может прервать опознание. Уникальные вещи и предметы, которые уже были в сумке, программа пропустит. Если вы сами откроете инвентарь или смените локацию, очередь очистится.</p></details>
+<p>Отпустите клавишу подбора и не двигайте персонажа и мышь хотя бы 150 мс. На каждую новую вещь выбранной редкости уходит один свиток мудрости. Программа пропускает уникальные предметы и вещи, которые уже были в сумке. Если прервать опознание, программа проверит результат последнего клика и расход свитка. Оставьте остальные вещи на своих местах, чтобы продолжить очередь. При смене локации очередь очищается.</p></details>
 <details id="dps-ru"><summary>Карта, опыт и DPS</summary>
 <p>В разделе <b>Map &amp; Atlas</b> отметьте нужные группы меток. Чтобы переместить карточку опыта, добычи или DPS, удерживайте назначенную в настройках клавишу и перетащите карточку. Оценка DPS учитывает потери здоровья и энергощита врагов, включая урон союзников. Избыточный урон не учитывается. Золотая строка показывает расчётный DPS навыка с текущими усилениями.</p></details>
 <details><summary>Инвентарь и тайник</summary>
